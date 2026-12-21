@@ -1,0 +1,102 @@
+﻿{
+    "id":  "evt-battle-of-stalingrad",
+    "type":  "event",
+    "nameZh":  "史達林格勒戰役",
+    "nameEn":  "Battle of Stalingrad",
+    "subtitle":  "蘇聯紅軍於伏爾加河畔圍殲德軍第六軍團，扭轉東線戰略主動權",
+    "basicInfo":  {
+                      "date":  "1942-08-23 至 1943-02-02",
+                      "periodId":  "period-1942-1943",
+                      "periodLabel":  "1942–1943｜戰爭轉折",
+                      "fields":  [
+                                     {
+                                         "label":  "事件分類",
+                                         "value":  "軍事戰役"
+                                     },
+                                     {
+                                         "label":  "發生地點",
+                                         "value":  "蘇聯史達林格勒（今伏爾加格勒）"
+                                     },
+                                     {
+                                         "label":  "主要參與方",
+                                         "value":  "蘇聯紅軍、納粹德國及軸心國盟軍"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "background",
+                         "title":  "歷史背景",
+                         "paragraphs":  [
+                                            "1941 年底德軍在莫斯科城下受挫後，已無力在整個東線發動全面攻勢。1942 年夏，希特勒發動「藍色方案」（Case Blue），將進攻重心轉向蘇聯南部，企圖奪取高加索油田以切斷蘇聯的能源供應。",
+                                            "位於伏爾加河下游的工業重鎮史達林格勒既是重要的軍工生產中心與南北水運樞紐，更因以蘇聯最高領袖史達林命名而具備極高的政治與心理象徵意義。"
+                                        ]
+                     },
+                     {
+                         "key":  "course",
+                         "title":  "事件經過",
+                         "paragraphs":  [
+                                            "1942 年 8 月下旬，德國第六軍團在猛烈空襲後攻入史達林格勒市區，雙方在瓦礫堆與工廠廢墟間展開極為殘酷的逐屋爭奪與近距離巷戰。蘇聯軍民死守伏爾加河西岸狹長陣地，將德軍主力死死牽制於城市消耗戰中。",
+                                            "1942 年 11 月 19 日，蘇聯紅軍發動「天王星行動」，從南北兩翼突破防線較弱的羅馬尼亞與軸心國側翼部隊，成功將約二十五萬至三十萬名德軍第六軍團官兵合圍於史達林格勒。由於希特勒嚴令不得突圍且德國空軍空運補給失敗，保盧斯元帥最終於 1943 年 2 月 2 日率殘部向蘇軍投降。"
+                                        ]
+                     },
+                     {
+                         "key":  "impact",
+                         "title":  "結果與影響",
+                         "paragraphs":  [
+                                            "史達林格勒戰役是第二次世界大戰歷史上傷亡最慘重的單一戰役之一，雙方總傷亡估計超過一百五十萬人。德軍損失了整支精銳的第六軍團及大量技術裝備，從此在東線徹底喪失戰略進攻主動權。",
+                                            "戰役結束後，蘇聯紅軍轉入全面反攻，並在隨後的庫斯克戰役（1943 年夏）進一步鞏固優勢，一路向西推進直至攻克柏林。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "史達林格勒的勝利極大提升了蘇聯在同盟國陣營中的戰略份量與外交話語權。由於蘇聯獨力承擔了歐洲大陸最主要的地面作戰消耗，史達林在後續的德黑蘭會議與雅爾達會議中得以更強勢地要求英美開闢西歐第二戰場並劃定戰後東歐勢力範圍。",
+                                            "同時，軸心國陣營內部的羅馬尼亞、匈牙利與義大利軍隊在此役遭受重創，動搖了軸心國衛星國對德國必勝的信心，加速了軸心國聯盟內部的裂解。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-operation-barbarossa",
+                                       "nameZh":  "巴巴羅薩作戰"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-germany",
+                                          "nameZh":  "德國（納粹德國）"
+                                      },
+                                      {
+                                          "id":  "country-ussr",
+                                          "nameZh":  "蘇聯"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-adolf-hitler",
+                                       "nameZh":  "阿道夫·希特勒"
+                                   },
+                                   {
+                                       "id":  "ppl-joseph-stalin",
+                                       "nameZh":  "約瑟夫·史達林"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "Imperial War Museums: What You Need To Know About The Battle Of Stalingrad",
+                        "authorOrOrg":  "Imperial War Museums (IWM)",
+                        "year":  null,
+                        "url":  "https://www.iwm.org.uk/history/what-you-need-to-know-about-the-battle-of-stalingrad"
+                    },
+                    {
+                        "title":  "The National WWII Museum: The Battle of Stalingrad",
+                        "authorOrOrg":  "The National WWII Museum",
+                        "year":  null,
+                        "url":  "https://www.nationalww2museum.org/war/articles/battle-stalingrad"
+                    }
+                ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "ppl-benito-mussolini",
+  "type": "person",
+  "nameZh": "貝尼托·墨索里尼",
+  "nameEn": "Benito Mussolini",
+  "subtitle": "義大利法西斯政權領袖，帶領義大利加入軸心國並於 1943 年下台",
+  "basicInfo": {
+    "date": "1883–1945",
+    "periodId": "period-1939-1941",
+    "periodLabel": "活躍於 1931–1945",
+    "fields": [
+      { "label": "國籍", "value": "義大利" },
+      { "label": "主要職務", "value": "義大利王國首相、法西斯黨領袖（Duce）、義大利社會共和國元首" }
+    ]
+  },
+  "sections": [
+    {
+      "key": "biography",
+      "title": "人物簡介",
+      "paragraphs": [
+        "貝尼托·墨索里尼（1883–1945），義大利法西斯主義創始人與獨裁者。1922 年掌權後建立一黨專政體制，1943 年 7 月遭罷黜逮捕，後於德軍扶持下在北義建立傀儡政權，1945 年 4 月遭義大利游擊隊處決。"
+      ]
+    },
+    {
+      "key": "roleInWar",
+      "title": "戰爭中的角色",
+      "paragraphs": [
+        "墨索里尼企圖在地中海與非洲重建「新羅馬帝國」，於 1940 年 6 月帶領義大利加入軸心國對英法宣戰。然而義軍在北非與巴爾幹戰場接連失利，使義大利淪為納粹德國的戰略附庸。"
+      ]
+    },
+    {
+      "key": "keyDecisions",
+      "title": "重要決策",
+      "paragraphs": [
+        "1935 年下令入侵衣索比亞、1939 年吞併阿爾巴尼亞並與德國簽署《鋼鐵條約》；1940 年趁法國潰敗之際倉促參戰，並於同年 9 月簽署《三國同盟條約》；1943 年 9 月獲德軍救出後成立「義大利社會共和國」（薩洛共和國），配合德軍鎮壓義大利抵抗運動。"
+      ]
+    },
+    {
+      "key": "historicalImpact",
+      "title": "歷史影響",
+      "paragraphs": [
+        "墨索里尼的擴張野心將義大利拖入毀滅性戰爭與 1943–1945 年的南北內戰，導致義大利法西斯政權徹底崩潰。戰後義大利廢除君主制建立共和國，並喪失所有海外殖民地。"
+      ]
+    }
+  ],
+  "related": {
+    "events": [
+      { "id": "evt-fall-of-france", "nameZh": "法國戰役與法國投降" },
+      { "id": "evt-tripartite-pact", "nameZh": "德義日三國同盟條約" },
+      { "id": "evt-fall-of-mussolini", "nameZh": "墨索里尼下台與義大利政局轉變" }
+    ],
+    "countries": [
+      { "id": "country-italy", "nameZh": "義大利（義大利王國／戰後共和國）" },
+      { "id": "country-germany", "nameZh": "德國（納粹德國）" }
+    ],
+    "people": [
+      { "id": "ppl-adolf-hitler", "nameZh": "阿道夫·希特勒" }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Holocaust Encyclopedia: Benito Mussolini",
+      "authorOrOrg": "United States Holocaust Memorial Museum (USHMM)",
+      "year": null,
+      "url": "https://encyclopedia.ushmm.org/content/en/article/benito-mussolini"
+    },
+    {
+      "title": "Imperial War Museums: How Italy Fell To The Allies In 1943",
+      "authorOrOrg": "Imperial War Museums (IWM)",
+      "year": null,
+      "url": "https://www.iwm.org.uk/history/how-italy-fell-to-the-allies-in-1943"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+﻿{
+    "id":  "country-usa",
+    "type":  "country",
+    "nameZh":  "美國（美利堅合眾國）",
+    "nameEn":  "United States of America",
+    "subtitle":  "同盟國工業與軍事主力，戰後主導聯合國與西方安全體系",
+    "basicInfo":  {
+                      "date":  "1931–1949",
+                      "periodId":  "period-1941-1942",
+                      "periodLabel":  "涵蓋 1931–1949 全期",
+                      "fields":  [
+                                     {
+                                         "label":  "首都",
+                                         "value":  "華盛頓哥倫比亞特區（Washington, D.C.）"
+                                     },
+                                     {
+                                         "label":  "政治陣營",
+                                         "value":  "同盟國核心（1941 年 12 月 8 日對日宣戰）"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "prewar",
+                         "title":  "戰前概況",
+                         "paragraphs":  [
+                                            "1930 年代美國深陷經濟大恐慌，羅斯福總統推動「新政」復甦經濟，外交上則受國會《中立法》與孤立主義思潮限制，對歐亞危機採取不直接軍事介入的立場（如僅提出「史汀生主義」不承認滿洲國）。"
+                                        ]
+                     },
+                     {
+                         "key":  "entry",
+                         "title":  "參戰背景",
+                         "paragraphs":  [
+                                            "1940 年法國淪陷後，美國轉為「民主國家的兵工廠」，於 1941 年 3 月通過《租借法案》大規模援助英國、中華民國與蘇聯，並對日本實施石油禁運。1941 年 12 月 7 日日本偷襲珍珠港，美國於 12 月 8 日對日宣戰，隨後德義對美宣戰，美國全面投入歐亞兩大戰場。"
+                                        ]
+                     },
+                     {
+                         "key":  "wartimeRole",
+                         "title":  "戰時角色",
+                         "paragraphs":  [
+                                            "美國採取「先歐後亞」戰略：在歐洲與英加盟軍共同進行北非登陸、義大利戰役與 1944 年諾曼第登陸；在太平洋戰場則於 1942 年中途島海戰後展開「跳島戰術」反攻，並於 1945 年 8 月對廣島、長崎投下原子彈，最終於東京灣密蘇里號接受日本投降。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "美國藉由《大西洋憲章》與《聯合國家宣言》確立了自由貿易、民族自決與集體安全的戰後藍圖，並透過無可匹敵的工業與金融實力，取代英國成為西方世界主導者。在雅爾達與波茨坦會議中，美國試圖兼顧與蘇聯的戰後合作及遏止其擴張，但美蘇意識形態與地緣利益衝突仍迅速浮現。"
+                                        ]
+                     },
+                     {
+                         "key":  "postwar",
+                         "title":  "戰後影響",
+                         "paragraphs":  [
+                                            "美國成為戰後全球頭號超級強權，主導聯合國成立、布列敦森林經濟體系、日本佔領與德國美佔區。面對冷戰升溫，美國於 1947 年提出杜魯門主義與馬歇爾計畫，並於 1949 年主導成立北約（NATO），徹底告別戰前孤立主義。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-atlantic-charter",
+                                       "nameZh":  "大西洋憲章"
+                                   },
+                                   {
+                                       "id":  "evt-pearl-harbor",
+                                       "nameZh":  "珍珠港事件"
+                                   },
+                                   {
+                                       "id":  "evt-normandy-landings",
+                                       "nameZh":  "諾曼第登陸"
+                                   },
+                                   {
+                                       "id":  "evt-yalta-conference",
+                                       "nameZh":  "雅爾達會議"
+                                   },
+                                   {
+                                       "id":  "evt-potsdam-conference",
+                                       "nameZh":  "波茨坦會議"
+                                   },
+                                   {
+                                       "id":  "evt-japanese-surrender",
+                                       "nameZh":  "日本投降與第二次世界大戰結束"
+                                   },
+                                   {
+                                       "id":  "evt-un-charter",
+                                       "nameZh":  "聯合國憲章簽署與聯合國成立"
+                                   },
+                                   {
+                                       "id":  "evt-nato-established",
+                                       "nameZh":  "北大西洋公約組織成立"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-uk",
+                                          "nameZh":  "英國"
+                                      },
+                                      {
+                                          "id":  "country-ussr",
+                                          "nameZh":  "蘇聯"
+                                      },
+                                      {
+                                          "id":  "country-roc",
+                                          "nameZh":  "中華民國"
+                                      },
+                                      {
+                                          "id":  "country-japan",
+                                          "nameZh":  "日本"
+                                      },
+                                      {
+                                          "id":  "country-germany",
+                                          "nameZh":  "德國（納粹德國）"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-chiang-kai-shek",
+                                       "nameZh":  "蔣中正"
+                                   },
+                                   {
+                                       "id":  "ppl-hideki-tojo",
+                                       "nameZh":  "東條英機"
+                                   },
+                                   {
+                                       "id":  "ppl-winston-churchill",
+                                       "nameZh":  "溫斯頓·邱吉爾"
+                                   },
+                                   {
+                                       "id":  "ppl-franklin-roosevelt",
+                                       "nameZh":  "富蘭克林·羅斯福"
+                                   },
+                                   {
+                                       "id":  "ppl-harry-truman",
+                                       "nameZh":  "哈瑞·杜魯門"
+                                   },
+                                   {
+                                       "id":  "ppl-dwight-eisenhower",
+                                       "nameZh":  "德懷特·艾森豪"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "Milestones in the History of U.S. Foreign Relations: 1937–1945 (Diplomacy and World War II)",
+                        "authorOrOrg":  "Office of the Historian, U.S. Department of State",
+                        "year":  null,
+                        "url":  "https://history.state.gov/milestones/1937-1945"
+                    },
+                    {
+                        "title":  "The National WWII Museum: The United States in World War II",
+                        "authorOrOrg":  "The National WWII Museum",
+                        "year":  null,
+                        "url":  "https://www.nationalww2museum.org/war/articles"
+                    }
+                ]
+}

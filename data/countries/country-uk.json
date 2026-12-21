@@ -1,0 +1,149 @@
+﻿{
+    "id":  "country-uk",
+    "type":  "country",
+    "nameZh":  "英國（大不列顛及北愛爾蘭聯合王國）",
+    "nameEn":  "United Kingdom",
+    "subtitle":  "同盟國核心戰勝國，歐洲西線與全球海權防線的重要支柱",
+    "basicInfo":  {
+                      "date":  "1931–1949",
+                      "periodId":  "period-1939-1941",
+                      "periodLabel":  "涵蓋 1931–1949 全期",
+                      "fields":  [
+                                     {
+                                         "label":  "首都",
+                                         "value":  "倫敦（London）"
+                                     },
+                                     {
+                                         "label":  "政治陣營",
+                                         "value":  "同盟國核心（1939 年 9 月 3 日對德宣戰）"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "prewar",
+                         "title":  "戰前概況",
+                         "paragraphs":  [
+                                            "1930 年代英國受經濟大恐慌與第一次世界大戰創傷影響，國內反戰情緒濃厚，國防預算受限。面對德國重整軍備與義大利擴張，張伯倫政府採取「綏靖政策」，試圖透過《慕尼黑協定》等外交讓步維持歐洲和平，同時保衛龐大的海外大英帝國。"
+                                        ]
+                     },
+                     {
+                         "key":  "entry",
+                         "title":  "參戰背景",
+                         "paragraphs":  [
+                                            "1939 年 3 月德國吞併捷克斯洛伐克後，英國宣告綏靖政策破產並向波蘭提供安全保證。1939 年 9 月 1 日德國入侵波蘭，英國遂於 9 月 3 日正式對德宣戰，並與大英國協自治領共同投入戰爭。"
+                                        ]
+                     },
+                     {
+                         "key":  "wartimeRole",
+                         "title":  "戰時角色",
+                         "paragraphs":  [
+                                            "1940 年 5 月邱吉爾出任戰時首相，在法國淪陷後領導英國於不列顛空戰中頂住德軍攻勢，並持續在大西洋護航戰、北非阿拉曼戰役、地中海及緬甸戰場作戰。1944 年英國與美、加等盟軍共同發動諾曼第登陸，最終贏得歐洲與亞太戰場勝利。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "英國戰時外交的核心是維繫與美國的「特殊關係」（《大西洋憲章》、《租借法案》）及與蘇聯的戰時同盟。然而英國國力在戰爭中急速消耗，國際主導權逐步轉移至美國手中，英國亦不得不在戰後秩序談判中面對美國對大英帝國殖民特惠體系的挑戰。"
+                                        ]
+                     },
+                     {
+                         "key":  "postwar",
+                         "title":  "戰後影響",
+                         "paragraphs":  [
+                                            "英國雖為聯合國安理會常任理事國與德國四國佔領國之一，但戰後財政瀕臨破產、國力大幅衰退。工黨艾德禮政府於國內推動福利國家建設，海外則面臨印度（1947）等殖民地獨立浪潮，大英帝國體系逐步解體。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-invasion-of-poland",
+                                       "nameZh":  "德國入侵波蘭"
+                                   },
+                                   {
+                                       "id":  "evt-fall-of-france",
+                                       "nameZh":  "法國戰役與法國投降"
+                                   },
+                                   {
+                                       "id":  "evt-atlantic-charter",
+                                       "nameZh":  "大西洋憲章"
+                                   },
+                                   {
+                                       "id":  "evt-normandy-landings",
+                                       "nameZh":  "諾曼第登陸"
+                                   },
+                                   {
+                                       "id":  "evt-yalta-conference",
+                                       "nameZh":  "雅爾達會議"
+                                   },
+                                   {
+                                       "id":  "evt-potsdam-conference",
+                                       "nameZh":  "波茨坦會議"
+                                   },
+                                   {
+                                       "id":  "evt-un-charter",
+                                       "nameZh":  "聯合國憲章簽署與聯合國成立"
+                                   },
+                                   {
+                                       "id":  "evt-nato-established",
+                                       "nameZh":  "北大西洋公約組織成立"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-usa",
+                                          "nameZh":  "美國"
+                                      },
+                                      {
+                                          "id":  "country-ussr",
+                                          "nameZh":  "蘇聯"
+                                      },
+                                      {
+                                          "id":  "country-germany",
+                                          "nameZh":  "德國（納粹德國）"
+                                      },
+                                      {
+                                          "id":  "country-roc",
+                                          "nameZh":  "中華民國"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-chiang-kai-shek",
+                                       "nameZh":  "蔣中正"
+                                   },
+                                   {
+                                       "id":  "ppl-winston-churchill",
+                                       "nameZh":  "溫斯頓·邱吉爾"
+                                   },
+                                   {
+                                       "id":  "ppl-franklin-roosevelt",
+                                       "nameZh":  "富蘭克林·羅斯福"
+                                   },
+                                   {
+                                       "id":  "ppl-charles-de-gaulle",
+                                       "nameZh":  "夏爾·戴高樂"
+                                   },
+                                   {
+                                       "id":  "ppl-dwight-eisenhower",
+                                       "nameZh":  "德懷特·艾森豪"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "Imperial War Museums: Britain In The Second World War",
+                        "authorOrOrg":  "Imperial War Museums (IWM)",
+                        "year":  null,
+                        "url":  "https://www.iwm.org.uk/history/second-world-war"
+                    },
+                    {
+                        "title":  "The National Archives (UK): The Second World War",
+                        "authorOrOrg":  "The National Archives, United Kingdom",
+                        "year":  null,
+                        "url":  "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/second-world-war/"
+                    }
+                ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "country-yugoslavia",
+  "type": "country",
+  "nameZh": "南斯拉夫（南斯拉夫王國／聯邦人民共和國）",
+  "nameEn": "Yugoslavia",
+  "subtitle": "1941 年遭軸心國入侵瓜分，境內展開激烈游擊抵抗並於戰後建立社會主義聯邦",
+  "basicInfo": {
+    "date": "1931–1949",
+    "periodId": "period-1942-1943",
+    "periodLabel": "涵蓋 1931–1949 全期",
+    "fields": [
+      { "label": "首都", "value": "貝爾格勒（Belgrade；戰時流亡政府設於倫敦）" },
+      { "label": "政治陣營", "value": "同盟國（1941 年 4 月遭軸心國入侵；境內游擊隊持續抗戰）" }
+    ]
+  },
+  "sections": [
+    {
+      "key": "prewar",
+      "title": "戰前概況",
+      "paragraphs": [
+        "一次大戰後成立的南斯拉夫王國是一個多民族國家，長期面臨塞爾維亞族與克羅埃西亞族之間的政治張力。1930 年代末隨著德義勢力向巴爾幹滲透，南斯拉夫在外交上試圖維持中立，但內政與安全壓力日益加劇。"
+      ]
+    },
+    {
+      "key": "entry",
+      "title": "參戰背景",
+      "paragraphs": [
+        "1941 年 3 月 25 日南斯拉夫攝政政府在德國壓力下簽署加入《三國同盟條約》，兩天後親盟軍軍官發動政變推翻攝政並宣布退出。希特勒隨即下令懲罰性進攻，1941 年 4 月 6 日德、義、匈、保聯軍入侵南斯拉夫，王國政府與國王流亡倫敦。"
+      ]
+    },
+    {
+      "key": "wartimeRole",
+      "title": "戰時角色",
+      "paragraphs": [
+        "南斯拉夫遭軸心國瓜分並扶植「克羅埃西亞獨立國」等傀儡政權，境內隨即爆發兩支主要抵抗力量：由米哈伊洛維奇領導、效忠流亡政府的保皇派「切特尼克」（Chetniks），以及由約瑟普·布羅茲·鐵托（Tito）領導的共產黨「南斯拉夫人民解放軍」（Partisans）。兩派之間亦發生激烈內戰，最終鐵托領導的跨民族游擊隊成為抗德主力並自行解放大部分國土。"
+      ]
+    },
+    {
+      "key": "internationalRelations",
+      "title": "國際關係分析",
+      "paragraphs": [
+        "英國與美國初期支持倫敦流亡政府與切特尼克，但 1943 年後因切特尼克與軸心國妥協且鐵托游擊隊牽制大量德軍，英美轉而軍援鐵托。由於南斯拉夫主要靠自身游擊隊而非蘇聯紅軍單獨解放，鐵托在戰後得以保有高度政治自主性。"
+      ]
+    },
+    {
+      "key": "postwar",
+      "title": "戰後影響",
+      "paragraphs": [
+        "1945 年南斯拉夫廢除君主制，建立由鐵托領導的「南斯拉夫聯邦人民共和國」。1948 年鐵托與史達林決裂，南斯拉夫被逐出共產黨情報局，成為冷戰期間獨立於蘇聯集團之外的社會主義國家與不結盟運動重要發起國。"
+      ]
+    }
+  ],
+  "related": {
+    "events": [
+      { "id": "evt-tripartite-pact", "nameZh": "德義日三國同盟條約" },
+      { "id": "evt-fall-of-mussolini", "nameZh": "墨索里尼下台與義大利政局轉變" }
+    ],
+    "countries": [
+      { "id": "country-germany", "nameZh": "德國（納粹德國）" },
+      { "id": "country-italy", "nameZh": "義大利（義大利王國／戰後共和國）" },
+      { "id": "country-uk", "nameZh": "英國" },
+      { "id": "country-ussr", "nameZh": "蘇聯" }
+    ],
+    "people": []
+  },
+  "sources": [
+    {
+      "title": "Holocaust Encyclopedia: Yugoslavia",
+      "authorOrOrg": "United States Holocaust Memorial Museum (USHMM)",
+      "year": null,
+      "url": "https://encyclopedia.ushmm.org/content/en/article/yugoslavia"
+    },
+    {
+      "title": "Imperial War Museums: The Partisans In Yugoslavia",
+      "authorOrOrg": "Imperial War Museums (IWM)",
+      "year": null,
+      "url": "https://www.iwm.org.uk/history/the-story-of-the-yugoslav-partisans"
+    }
+  ]
+}

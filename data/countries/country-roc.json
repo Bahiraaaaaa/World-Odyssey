@@ -1,0 +1,141 @@
+﻿{
+    "id":  "country-roc",
+    "type":  "country",
+    "nameZh":  "中華民國",
+    "nameEn":  "Republic of China",
+    "subtitle":  "1931–1945 年亞洲反侵略核心國家，同盟國四強之一",
+    "basicInfo":  {
+                      "date":  "1931–1949",
+                      "periodId":  "period-1937-1939",
+                      "periodLabel":  "涵蓋 1931–1949 全期",
+                      "fields":  [
+                                     {
+                                         "label":  "戰時陪都",
+                                         "value":  "重慶（1937–1946）"
+                                     },
+                                     {
+                                         "label":  "政治陣營",
+                                         "value":  "同盟國（1941 年 12 月正式宣戰後）"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "prewar",
+                         "title":  "戰前概況",
+                         "paragraphs":  [
+                                            "1928 年國民政府完成北伐與東北易幟後，名義上統一中國，但仍面臨軍閥殘餘、國共衝突與日本帝國主義擴張的多重壓力。1931 年九一八事變後東北三省淪陷，國民政府在「安內攘外」方針下試圖爭取國防建設時間，同時面對國內日益高漲的抗日呼聲。"
+                                        ]
+                     },
+                     {
+                         "key":  "entry",
+                         "title":  "參戰背景",
+                         "paragraphs":  [
+                                            "1937 年 7 月七七事變爆發後，中日地方衝突迅速擴大為全面戰爭，中國成為二戰最早進入全面戰時狀態的國家。1941 年 12 月珍珠港事件後，中華民國政府正式對日本、德國與義大利宣戰，中國戰場遂與歐美同盟國戰場正式合流。"
+                                        ]
+                     },
+                     {
+                         "key":  "wartimeRole",
+                         "title":  "戰時角色",
+                         "paragraphs":  [
+                                            "國民政府遷都重慶後採取「以空間換取時間」的持久消耗戰略，長期牽制大量日本陸軍主力於中國大陸，減輕了同盟國在太平洋與東南亞的軍事壓力。此外，中國亦派遣遠征軍赴緬甸作戰，並作為開羅會議等重要戰時外交的參與方。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "抗戰初期中國主要依賴蘇聯物資與有限西方援助孤立作戰；太平洋戰爭爆發後，美國透過《租借法案》與飛虎隊強化援華，英國與美國亦於 1943 年廢除在華不平等條約，並支持中國躋身戰後聯合國安理會常任理事國。然而，美英「先歐後亞」戰略與戰時補給線受阻，亦使中國戰場長期處於資源匱乏與外交博弈之中。"
+                                        ]
+                     },
+                     {
+                         "key":  "postwar",
+                         "title":  "戰後影響",
+                         "paragraphs":  [
+                                            "1945 年抗戰勝利後，中華民國收復東北與台灣澎湖，並成為聯合國創始會員國及安理會常任理事國，國際地位達到近代高峰。然而八年抗戰嚴重耗損國家經濟與社會基礎，戰後隨即爆發全面國共內戰，最終導致 1949 年兩岸分治的政治格局。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-mukden-incident",
+                                       "nameZh":  "九一八事變"
+                                   },
+                                   {
+                                       "id":  "evt-marco-polo-bridge",
+                                       "nameZh":  "七七事變（盧溝橋事變）"
+                                   },
+                                   {
+                                       "id":  "evt-nanjing-massacre",
+                                       "nameZh":  "南京大屠殺"
+                                   },
+                                   {
+                                       "id":  "evt-pearl-harbor",
+                                       "nameZh":  "珍珠港事件"
+                                   },
+                                   {
+                                       "id":  "evt-yalta-conference",
+                                       "nameZh":  "雅爾達會議"
+                                   },
+                                   {
+                                       "id":  "evt-potsdam-conference",
+                                       "nameZh":  "波茨坦會議"
+                                   },
+                                   {
+                                       "id":  "evt-japanese-surrender",
+                                       "nameZh":  "日本投降與第二次世界大戰結束"
+                                   },
+                                   {
+                                       "id":  "evt-un-charter",
+                                       "nameZh":  "聯合國憲章簽署與聯合國成立"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-japan",
+                                          "nameZh":  "日本"
+                                      },
+                                      {
+                                          "id":  "country-usa",
+                                          "nameZh":  "美國"
+                                      },
+                                      {
+                                          "id":  "country-uk",
+                                          "nameZh":  "英國"
+                                      },
+                                      {
+                                          "id":  "country-ussr",
+                                          "nameZh":  "蘇聯"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-chiang-kai-shek",
+                                       "nameZh":  "蔣中正"
+                                   },
+                                   {
+                                       "id":  "ppl-hideki-tojo",
+                                       "nameZh":  "東條英機"
+                                   },
+                                   {
+                                       "id":  "ppl-franklin-roosevelt",
+                                       "nameZh":  "富蘭克林·羅斯福"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "Milestones in the History of U.S. Foreign Relations: The Cairo Conference, 1943",
+                        "authorOrOrg":  "Office of the Historian, U.S. Department of State",
+                        "year":  null,
+                        "url":  "https://history.state.gov/milestones/1937-1945/cairo"
+                    },
+                    {
+                        "title":  "Imperial War Museums: China\u0027s War With Japan",
+                        "authorOrOrg":  "Imperial War Museums (IWM)",
+                        "year":  null,
+                        "url":  "https://www.iwm.org.uk/history/chinas-war-with-japan"
+                    }
+                ]
+}

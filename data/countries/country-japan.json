@@ -1,0 +1,133 @@
+﻿{
+    "id":  "country-japan",
+    "type":  "country",
+    "nameZh":  "日本（大日本帝國）",
+    "nameEn":  "Japan (Empire of Japan)",
+    "subtitle":  "軸心國亞太核心國，發動侵華與太平洋戰爭並於 1945 年戰敗投降",
+    "basicInfo":  {
+                      "date":  "1931–1945（1945 年後由盟軍佔領）",
+                      "periodId":  "period-1941-1942",
+                      "periodLabel":  "涵蓋 1931–1949 全期",
+                      "fields":  [
+                                     {
+                                         "label":  "首都",
+                                         "value":  "東京（Tokyo）"
+                                     },
+                                     {
+                                         "label":  "政治陣營",
+                                         "value":  "軸心國核心（1945 年 9 月 2 日簽署降書）"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "prewar",
+                         "title":  "戰前概況",
+                         "paragraphs":  [
+                                            "1930 年代初期，受經濟大恐慌與軍部勢力膨脹影響，日本政黨政治逐步被軍國主義取代。1931 年關東軍策畫九一八事變佔領中國東北並扶植「滿洲國」，隨後日本退出國際聯盟，與英美主導的華盛頓體系徹底決裂。"
+                                        ]
+                     },
+                     {
+                         "key":  "entry",
+                         "title":  "參戰背景",
+                         "paragraphs":  [
+                                            "1937 年七七事變後日本發動全面侵華戰爭，卻深陷中國戰場的長期消耗。1940 年日本與德、義簽署《三國同盟條約》並進駐法屬印度支那，引發美國凍結資產與石油禁運；為奪取東南亞資源，日本遂於 1941 年 12 月 7 日偷襲珍珠港，發動太平洋戰爭。"
+                                        ]
+                     },
+                     {
+                         "key":  "wartimeRole",
+                         "title":  "戰時角色",
+                         "paragraphs":  [
+                                            "1942 年上半年日本控制朝鮮、台灣、中國大片淪陷區及東南亞多地，但 1942 年 6 月中途島海戰後喪失海空主動權。日本在佔領區推行資源掠奪與軍事高壓統治，並造成南京大屠殺等嚴重戰爭暴行。1945 年 8 月在廣島長崎原子彈轟炸與蘇聯對日宣戰雙重衝擊下，日本於 8 月 15 日宣布投降、9 月 2 日正式簽署降書。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "日本雖屬軸心國，但與德義之間缺乏實質聯合作戰能力，1941 年 4 月更與蘇聯簽署《日蘇中立條約》以確保北翼安全。日本低估了美國的工業動員能力與中國的抗戰意志，最終在多線消耗下全面潰敗。"
+                                        ]
+                     },
+                     {
+                         "key":  "postwar",
+                         "title":  "戰後影響",
+                         "paragraphs":  [
+                                            "日本喪失所有海外殖民地與佔領區，本土由盟軍最高統帥（GHQ/SCAP，以美軍為主）佔領，進行非軍事化、東京審判與民主憲政改革（1947 年《和平憲法》）。戰後隨著冷戰在東亞升溫，日本逐步轉型為美國在亞太的重要盟友。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-mukden-incident",
+                                       "nameZh":  "九一八事變"
+                                   },
+                                   {
+                                       "id":  "evt-marco-polo-bridge",
+                                       "nameZh":  "七七事變（盧溝橋事變）"
+                                   },
+                                   {
+                                       "id":  "evt-nanjing-massacre",
+                                       "nameZh":  "南京大屠殺"
+                                   },
+                                   {
+                                       "id":  "evt-tripartite-pact",
+                                       "nameZh":  "德義日三國同盟條約"
+                                   },
+                                   {
+                                       "id":  "evt-pearl-harbor",
+                                       "nameZh":  "珍珠港事件"
+                                   },
+                                   {
+                                       "id":  "evt-japanese-surrender",
+                                       "nameZh":  "日本投降與第二次世界大戰結束"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-roc",
+                                          "nameZh":  "中華民國"
+                                      },
+                                      {
+                                          "id":  "country-usa",
+                                          "nameZh":  "美國"
+                                      },
+                                      {
+                                          "id":  "country-germany",
+                                          "nameZh":  "德國（納粹德國）"
+                                      },
+                                      {
+                                          "id":  "country-ussr",
+                                          "nameZh":  "蘇聯"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-chiang-kai-shek",
+                                       "nameZh":  "蔣中正"
+                                   },
+                                   {
+                                       "id":  "ppl-hideki-tojo",
+                                       "nameZh":  "東條英機"
+                                   },
+                                   {
+                                       "id":  "ppl-harry-truman",
+                                       "nameZh":  "哈瑞·杜魯門"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "National Diet Library: Modern Japan in Archives (1931–1945)",
+                        "authorOrOrg":  "National Diet Library, Japan",
+                        "year":  null,
+                        "url":  "https://www.ndl.go.jp/modern/e/cha4/index.html"
+                    },
+                    {
+                        "title":  "Milestones in the History of U.S. Foreign Relations: Occupation and Reconstruction of Japan, 1945–52",
+                        "authorOrOrg":  "Office of the Historian, U.S. Department of State",
+                        "year":  null,
+                        "url":  "https://history.state.gov/milestones/1945-1952/japan-reconstruction"
+                    }
+                ]
+}

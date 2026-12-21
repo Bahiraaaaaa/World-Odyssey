@@ -1,0 +1,79 @@
+{
+  "id": "ppl-adolf-hitler",
+  "type": "person",
+  "nameZh": "阿道夫·希特勒",
+  "nameEn": "Adolf Hitler",
+  "subtitle": "納粹德國元首，發動歐洲戰爭並主導猶太人大屠殺",
+  "basicInfo": {
+    "date": "1889–1945",
+    "periodId": "period-1939-1941",
+    "periodLabel": "活躍於 1933–1945",
+    "fields": [
+      { "label": "國籍", "value": "德國（出生於奧地利）" },
+      { "label": "主要職務", "value": "納粹黨領袖、德國總理、元首兼最高統帥（Führer）" }
+    ]
+  },
+  "sections": [
+    {
+      "key": "biography",
+      "title": "人物簡介",
+      "paragraphs": [
+        "阿道夫·希特勒（1889–1945），納粹德國極權獨裁者。1933 年出任德國總理後迅速摧毀威瑪共和國民主體制，自任「元首」，集黨、政、軍大權於一身，直至 1945 年 4 月 30 日在柏林自殺身亡。"
+      ]
+    },
+    {
+      "key": "roleInWar",
+      "title": "戰爭中的角色",
+      "paragraphs": [
+        "希特勒是第二次世界大戰歐洲戰場的直接發動者。他親自指揮德軍對波蘭、西歐及蘇聯的侵略作戰，同時作為納粹種族滅絕意識形態的核心推動者，下令並縱容在佔領區實施猶太人大屠殺與大規模戰爭暴行。"
+      ]
+    },
+    {
+      "key": "keyDecisions",
+      "title": "重要決策",
+      "paragraphs": [
+        "1939 年 8 月與蘇聯簽署《德蘇互不侵犯條約》並於 9 月入侵波蘭；1941 年 6 月撕毀條約發動「巴巴羅薩作戰」入侵蘇聯，同年 12 月對美國宣戰，使德國陷入東西兩線消耗戰；戰局逆轉後仍嚴令德軍死守不退（如史達林格勒戰役），加速德國潰敗。"
+      ]
+    },
+    {
+      "key": "historicalImpact",
+      "title": "歷史影響",
+      "paragraphs": [
+        "希特勒的侵略與種族滅絕政策導致歐洲數千萬軍民死亡及約六百萬猶太人遇難，並使德國在 1945 年徹底戰敗、國土遭盟軍分區佔領與分裂。其罪行直接促成戰後紐倫堡審判與國際人權法制的建立。"
+      ]
+    }
+  ],
+  "related": {
+    "events": [
+      { "id": "evt-nazi-soviet-pact", "nameZh": "德蘇互不侵犯條約" },
+      { "id": "evt-invasion-of-poland", "nameZh": "德國入侵波蘭" },
+      { "id": "evt-fall-of-france", "nameZh": "法國戰役與法國投降" },
+      { "id": "evt-operation-barbarossa", "nameZh": "巴巴羅薩作戰" },
+      { "id": "evt-holocaust", "nameZh": "猶太人大屠殺" },
+      { "id": "evt-battle-of-stalingrad", "nameZh": "史達林格勒戰役" }
+    ],
+    "countries": [
+      { "id": "country-germany", "nameZh": "德國（納粹德國）" },
+      { "id": "country-ussr", "nameZh": "蘇聯" },
+      { "id": "country-poland", "nameZh": "波蘭" }
+    ],
+    "people": [
+      { "id": "ppl-benito-mussolini", "nameZh": "貝尼托·墨索里尼" },
+      { "id": "ppl-joseph-stalin", "nameZh": "約瑟夫·史達林" }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Holocaust Encyclopedia: Adolf Hitler",
+      "authorOrOrg": "United States Holocaust Memorial Museum (USHMM)",
+      "year": null,
+      "url": "https://encyclopedia.ushmm.org/content/en/article/adolf-hitler"
+    },
+    {
+      "title": "Imperial War Museums: How Did Hitler Happen?",
+      "authorOrOrg": "Imperial War Museums (IWM)",
+      "year": null,
+      "url": "https://www.iwm.org.uk/history/how-did-hitler-happen"
+    }
+  ]
+}

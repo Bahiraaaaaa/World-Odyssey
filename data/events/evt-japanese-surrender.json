@@ -1,0 +1,126 @@
+﻿{
+    "id":  "evt-japanese-surrender",
+    "type":  "event",
+    "nameZh":  "日本投降與第二次世界大戰結束",
+    "nameEn":  "Surrender of Japan and End of World War II",
+    "subtitle":  "日本於 1945 年 8 月宣布接受波茨坦公告，9 月 2 日正式簽署降書",
+    "basicInfo":  {
+                      "date":  "1945-09-02（8 月 15 日宣布投降）",
+                      "periodId":  "period-1945-1949",
+                      "periodLabel":  "1945–1949｜戰後秩序與世界重組",
+                      "fields":  [
+                                     {
+                                         "label":  "事件分類",
+                                         "value":  "軍事戰役"
+                                     },
+                                     {
+                                         "label":  "簽署地點",
+                                         "value":  "東京灣美國戰列艦密蘇里號（USS Missouri）"
+                                     },
+                                     {
+                                         "label":  "主要參與方",
+                                         "value":  "大日本帝國、美國、中華民國、英國、蘇聯等九個同盟國代表"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "background",
+                         "title":  "歷史背景",
+                         "paragraphs":  [
+                                            "1945 年夏，德國已於 5 月投降，日本在太平洋戰場失去制海與制空權，沖繩戰役失利後本土面臨美軍全面海上封鎖與戰略轟炸，糧食與工業資源近乎枯竭。",
+                                            "1945 年 7 月 26 日美、英、中三國發表《波茨坦公告》要求日本無條件投降，但日本軍部主戰派仍企圖透過「本土決戰」爭取較有利的停戰條件。"
+                                        ]
+                     },
+                     {
+                         "key":  "course",
+                         "title":  "事件經過",
+                         "paragraphs":  [
+                                            "1945 年 8 月 6 日與 9 日，美國先後在廣島與長崎投下原子彈，造成巨大平民傷亡與城市毀滅；同時，8 月 8 日蘇聯依雅爾達承諾對日宣戰，並於 8 月 9 日凌晨出兵進攻滿洲、朝鮮北部及庫頁島南部。",
+                                            "在雙重軍事衝擊與國內經濟崩潰下，日本最高戰爭指導會議就是否接受《波茨坦公告》陷入激烈爭論，最終由昭和天皇「聖斷」決定接受投降條件。8 月 15 日（日本時間），天皇透過廣播發表《終戰詔書》宣布投降；9 月 2 日，日本政府與軍方代表在東京灣密蘇里號戰艦上正式簽署《降伏文書》，第二次世界大戰正式結束。"
+                                        ]
+                     },
+                     {
+                         "key":  "impact",
+                         "title":  "結果與影響",
+                         "paragraphs":  [
+                                            "日本喪失所有海外殖民地與佔領區（包含台灣、澎湖、朝鮮、滿洲及太平洋島嶼），本土由盟軍最高統帥（GHQ/SCAP，以美軍為主）實施軍事佔領，展開非軍事化與民主憲政改革（1947 年《日本國憲法》）。",
+                                            "同時，日本戰敗在東亞與東南亞留下權力真空，加速了歐洲殖民帝國在亞洲的瓦解，也促使中國國共內戰與朝鮮半島南北分治等戰後衝突浮現。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "歷史學界普遍認為，日本投降是多重因素交織的結果，包括美軍長期海上封鎖與戰略轟炸、廣島與長崎原子彈的震撼、蘇聯對日宣戰切斷日本透過蘇聯斡旋的最後外交幻想，以及日本國內統治菁英對體制崩潰的恐懼。",
+                                            "在戰後權力格局上，美國獨力主導日本本土佔領，而蘇聯則控制了滿洲、北韓與千島群島，使東亞迅速成為美蘇冷戰對峙的前線之一。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-potsdam-conference",
+                                       "nameZh":  "波茨坦會議"
+                                   },
+                                   {
+                                       "id":  "evt-yalta-conference",
+                                       "nameZh":  "雅爾達會議"
+                                   },
+                                   {
+                                       "id":  "evt-pearl-harbor",
+                                       "nameZh":  "珍珠港事件"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-roc",
+                                          "nameZh":  "中華民國"
+                                      },
+                                      {
+                                          "id":  "country-japan",
+                                          "nameZh":  "日本（大日本帝國）"
+                                      },
+                                      {
+                                          "id":  "country-ussr",
+                                          "nameZh":  "蘇聯"
+                                      },
+                                      {
+                                          "id":  "country-usa",
+                                          "nameZh":  "美國"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-chiang-kai-shek",
+                                       "nameZh":  "蔣中正"
+                                   },
+                                   {
+                                       "id":  "ppl-hideki-tojo",
+                                       "nameZh":  "東條英機"
+                                   },
+                                   {
+                                       "id":  "ppl-joseph-stalin",
+                                       "nameZh":  "約瑟夫·史達林"
+                                   },
+                                   {
+                                       "id":  "ppl-harry-truman",
+                                       "nameZh":  "哈瑞·杜魯門"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "National Archives: Japanese Instrument of Surrender, 1945",
+                        "authorOrOrg":  "U.S. National Archives and Records Administration (NARA)",
+                        "year":  null,
+                        "url":  "https://www.archives.gov/milestone-documents/surrender-of-japan"
+                    },
+                    {
+                        "title":  "The National WWII Museum: V-J Day and the End of World War II",
+                        "authorOrOrg":  "The National WWII Museum",
+                        "year":  null,
+                        "url":  "https://www.nationalww2museum.org/war/articles/v-j-day"
+                    }
+                ]
+}

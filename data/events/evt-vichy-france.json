@@ -1,0 +1,101 @@
+﻿{
+    "id":  "evt-vichy-france",
+    "type":  "event",
+    "nameZh":  "維琪法國政權成立",
+    "nameEn":  "Establishment of Vichy France",
+    "subtitle":  "法國停戰後於南部維琪建立與納粹德國合作的威權政權",
+    "basicInfo":  {
+                      "date":  "1940-07-10",
+                      "periodId":  "period-1939-1941",
+                      "periodLabel":  "1939–1941｜歐洲戰爭與軸心國擴張",
+                      "fields":  [
+                                     {
+                                         "label":  "事件分類",
+                                         "value":  "政治變動"
+                                     },
+                                     {
+                                         "label":  "發生地點",
+                                         "value":  "法國維琪（Vichy）"
+                                     },
+                                     {
+                                         "label":  "主要參與方",
+                                         "value":  "貝當元帥（菲利普·貝當）、法蘭西國民議會、納粹德國"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "background",
+                         "title":  "歷史背景",
+                         "paragraphs":  [
+                                            "1940 年 5 月至 6 月的法國戰役中，德軍突破阿登森林並攻佔巴黎。6 月 22 日，法蘭西第三共和國政府與德國簽署《第二次貢比涅停戰協定》，法國北部與大西洋沿岸劃為德國軍事佔領區，南部則保留為名義上未受直接佔領的「自由區」。"
+                                        ]
+                     },
+                     {
+                         "key":  "course",
+                         "title":  "事件經過",
+                         "paragraphs":  [
+                                            "1940 年 7 月 10 日，遷往中部溫泉小鎮維琪的法國國民議會以壓倒性票數通過修憲法案，授予一次大戰名將菲利普·貝當（Philippe Pétain）元帥全權，正式終結法蘭西第三共和國，建立「法蘭西國」（史稱維琪法國）。",
+                                            "維琪政權廢除議會民主與「自由、平等、博愛」口號，改採「勞動、家庭、祖國」的保守威權體制，並採取對德「合作政策」（Collaboration）。與此同時，流亡倫敦的夏爾·戴高樂將軍拒絕承認停戰與維琪政權，領導「自由法國」繼續與同盟國並肩作戰，法國境內亦逐漸形成地下抵抗運動（Résistance）。"
+                                        ]
+                     },
+                     {
+                         "key":  "impact",
+                         "title":  "結果與影響",
+                         "paragraphs":  [
+                                            "維琪政府並非單純被動的傀儡，而是主動制定並執行了多項配合納粹德國的政策，包括頒布反猶太法規、剝奪猶太人公民權，並動員法國警察協助逮捕與遣送境內猶太人前往納粹集中營與滅絕營（如 1942 年冬賽館事件）。",
+                                            "1942 年 11 月盟軍登陸法屬北非後，德軍隨即進駐維琪「自由區」，使維琪政權徹底喪失僅存的自治空間。1944 年法國解放後，維琪政權瓦解，貝當等人受審，而「維琪記憶」與法國抵抗運動之間的歷史評價，長期成為戰後法國社會與政治的深刻議題。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "維琪法國的存在使法國在二戰期間呈現「雙重政權」的特殊外交局面：德國利用維琪政府維持法國本土秩序與經濟榨取，並減少直接駐軍成本；美國在 1942 年底前曾一度與維琪維持外交關係，試圖牽制法國艦隊與北非殖民地不落入德軍之手。",
+                                            "英國則轉而承認並支持戴高樂的自由法國，使法國的海外殖民地（如法屬赤道非洲、法屬印度支那）成為同盟國與軸心國外交與軍事爭奪的前線。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-fall-of-france",
+                                       "nameZh":  "法國戰役與法國投降"
+                                   },
+                                   {
+                                       "id":  "evt-holocaust",
+                                       "nameZh":  "猶太人大屠殺"
+                                   },
+                                   {
+                                       "id":  "evt-normandy-landings",
+                                       "nameZh":  "諾曼第登陸"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-france",
+                                          "nameZh":  "法國"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-charles-de-gaulle",
+                                       "nameZh":  "夏爾·戴高樂"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "Holocaust Encyclopedia: Vichy France",
+                        "authorOrOrg":  "United States Holocaust Memorial Museum (USHMM)",
+                        "year":  null,
+                        "url":  "https://encyclopedia.ushmm.org/content/en/article/vichy-france"
+                    },
+                    {
+                        "title":  "Imperial War Museums: How France Was Divided After The Fall Of Paris",
+                        "authorOrOrg":  "Imperial War Museums (IWM)",
+                        "year":  null,
+                        "url":  "https://www.iwm.org.uk/history/what-was-vichy-france"
+                    }
+                ]
+}

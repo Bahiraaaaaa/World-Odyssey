@@ -1,0 +1,253 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "year": 1945,
+    "referenceDate": "1945-09-02",
+    "geometryType": "point",
+    "source": "World Odyssey 人工整理核心國家代表點位（依據 1945 年 9 月 2 日二戰結束時歷史狀態）",
+    "isTestData": false,
+    "note": "點位僅代表國家歷史資訊的地理參考位置（首都或戰後政治中心），不代表實際領土或軍事控制範圍。"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [13.4, 52.52] },
+      "properties": {
+        "entityId": "gw-255",
+        "nameZh": "德國（盟軍四國軍事佔領區）",
+        "nameEn": "Germany (Allied Occupation Zones)",
+        "year": 1945,
+        "latitude": 52.52,
+        "longitude": 13.4,
+        "referenceCity": "柏林（Berlin，四國分區管制）",
+        "referenceDate": "1945-09-02",
+        "alignment": "other",
+        "statusKey": "occupied",
+        "entityType": "occupied_zone",
+        "summary": "戰敗投降並由盟軍分區佔領：1945 年 5 月 8 日無條件投降，中央政府主權暫停，依波茨坦會議由美、英、法、蘇四國劃分軍事佔領區（柏林亦分四區），東部領土交由波蘭與蘇聯管轄。",
+        "sourceDataset": "World Odyssey 人工整理（1945-09-02 核心國家點位）",
+        "sources": ["參考座標：柏林（52.52°N, 13.40°E）", "歷史依據：1945 年德國戰敗與波茨坦會議分區佔領史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.69, 35.69] },
+      "properties": {
+        "entityId": "gw-740",
+        "nameZh": "日本（盟軍軍事佔領下）",
+        "nameEn": "Japan (Allied Occupation)",
+        "year": 1945,
+        "latitude": 35.69,
+        "longitude": 139.69,
+        "referenceCity": "東京（Tokyo）",
+        "referenceDate": "1945-09-02",
+        "alignment": "other",
+        "statusKey": "occupied",
+        "entityType": "occupied_zone",
+        "summary": "戰敗投降並由盟軍佔領：1945 年 8 月 15 日宣布投降、9 月 2 日正式簽署降書，喪失所有海外殖民地與佔領區（台灣、朝鮮、滿洲等），本土由盟軍最高統帥（GHQ/SCAP，以美軍為主）實施軍事佔領。",
+        "sourceDataset": "World Odyssey 人工整理（1945-09-02 核心國家點位）",
+        "sources": ["參考座標：東京（35.69°N, 139.69°E）", "歷史依據：1945 年 9 月 2 日日本簽署降書與盟軍佔領史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [12.5, 41.9] },
+      "properties": {
+        "entityId": "gw-325",
+        "nameZh": "義大利（戰後過渡期／曾轉向與盟軍合作）",
+        "nameEn": "Italy (Post-Armistice / Co-belligerent)",
+        "year": 1945,
+        "latitude": 41.9,
+        "longitude": 12.5,
+        "referenceCity": "羅馬（Rome）",
+        "referenceDate": "1945-09-02",
+        "alignment": "other",
+        "statusKey": "other",
+        "entityType": "sovereign_state",
+        "summary": "已轉向與盟軍合作並結束戰事：1943 年 9 月與盟軍停戰並對德宣戰（成為同盟國共同交戰國），北部薩洛共和國於 1945 年 4 月瓦解；1945 年 9 月處於戰後政治重建與喪失殖民地之過渡期。",
+        "sourceDataset": "World Odyssey 人工整理（1945-09-02 核心國家點位）",
+        "sources": ["參考座標：羅馬（41.90°N, 12.50°E）", "歷史依據：1943–1945 年義大利停戰轉向與戰後過渡史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.13, 51.51] },
+      "properties": {
+        "entityId": "gw-200",
+        "nameZh": "英國（大不列顛及北愛爾蘭聯合王國）",
+        "nameEn": "United Kingdom",
+        "year": 1945,
+        "latitude": 51.51,
+        "longitude": -0.13,
+        "referenceCity": "倫敦（London）",
+        "referenceDate": "1945-09-02",
+        "alignment": "allied",
+        "statusKey": "allied",
+        "entityType": "sovereign_state",
+        "summary": "同盟國戰勝國與聯合國創始國之一。參與德國分區佔領，惟戰後國力受創，海外殖民帝國隨即面臨去殖民化浪潮。",
+        "sourceDataset": "World Odyssey 人工整理（1945-09-02 核心國家點位）",
+        "sources": ["參考座標：倫敦（51.51°N, 0.13°W）", "歷史依據：1945 年二戰結束與英國戰勝國地位史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.35, 48.86] },
+      "properties": {
+        "entityId": "gw-220",
+        "nameZh": "法蘭西共和國（臨時政府）",
+        "nameEn": "France (Provisional Government)",
+        "year": 1945,
+        "latitude": 48.86,
+        "longitude": 2.35,
+        "referenceCity": "巴黎（Paris）",
+        "referenceDate": "1945-09-02",
+        "alignment": "allied",
+        "statusKey": "allied",
+        "entityType": "sovereign_state",
+        "summary": "同盟國戰勝國（恢復主權）：1944 年解放後由戴高樂領導臨時政府，1945 年成為聯合國安理會常任理事國及德國四國佔領國之一。",
+        "sourceDataset": "World Odyssey 人工整理（1945-09-02 核心國家點位）",
+        "sources": ["參考座標：巴黎（48.86°N, 2.35°E）", "歷史依據：1945 年法國恢復主權與戰勝國地位史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [37.62, 55.75] },
+      "properties": {
+        "entityId": "gw-365",
+        "nameZh": "蘇聯（蘇維埃社會主義共和國聯盟）",
+        "nameEn": "Soviet Union",
+        "year": 1945,
+        "latitude": 55.75,
+        "longitude": 37.62,
+        "referenceCity": "莫斯科（Moscow）",
+        "referenceDate": "1945-09-02",
+        "alignment": "allied",
+        "statusKey": "allied",
+        "entityType": "sovereign_state",
+        "summary": "同盟國戰勝國。擊敗德國並主導東歐勢力範圍，8 月對日宣戰佔領滿洲、南庫頁島、千島群島與北韓；戰後實際控制並併入波羅的海三國（愛沙尼亞、拉脫維亞、立陶宛），惟該併入未獲美英等西方國家法理承認。",
+        "sourceDataset": "World Odyssey 人工整理（1945-09-02 核心國家點位）",
+        "sources": ["參考座標：莫斯科（55.75°N, 37.62°E）", "歷史依據：1945 年蘇聯戰勝國地位與波羅的海三國併入爭議史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-77.04, 38.9] },
+      "properties": {
+        "entityId": "gw-2",
+        "nameZh": "美利堅合眾國",
+        "nameEn": "United States of America",
+        "year": 1945,
+        "latitude": 38.9,
+        "longitude": -77.04,
+        "referenceCity": "華盛頓哥倫比亞特區（Washington, D.C.）",
+        "referenceDate": "1945-09-02",
+        "alignment": "allied",
+        "statusKey": "allied",
+        "entityType": "sovereign_state",
+        "summary": "同盟國戰勝國。1945 年成為戰後最具影響力的超級強權，主導日本軍事佔領與德國美佔區，並推動聯合國成立。",
+        "sourceDataset": "World Odyssey 人工整理（1945-09-02 核心國家點位）",
+        "sources": ["參考座標：華盛頓哥倫比亞特區（38.90°N, 77.04°W）", "歷史依據：1945 年美國戰勝國與戰後秩序主導地位史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [106.55, 29.56] },
+      "properties": {
+        "entityId": "gw-710",
+        "nameZh": "中華民國",
+        "nameEn": "Republic of China",
+        "year": 1945,
+        "latitude": 29.56,
+        "longitude": 106.55,
+        "referenceCity": "重慶（Chongqing，1945 年 9 月仍為戰時陪都，隨後準備還都南京）",
+        "referenceDate": "1945-09-02",
+        "alignment": "allied",
+        "statusKey": "allied",
+        "entityType": "sovereign_state",
+        "summary": "同盟國戰勝國與聯合國安理會常任理事國。1945 年 8 月抗戰勝利，收復日軍佔領區、東北與台灣澎湖（10 月光復），惟戰後隨即面臨國共衝突重啟。",
+        "sourceDataset": "World Odyssey 人工整理（1945-09-02 核心國家點位）",
+        "sources": ["參考座標：重慶（29.56°N, 106.55°E）", "歷史依據：1945 年中華民國抗戰勝利與受降史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [21.01, 52.23] },
+      "properties": {
+        "entityId": "gw-290",
+        "nameZh": "波蘭（戰後臨時政府）",
+        "nameEn": "Poland",
+        "year": 1945,
+        "latitude": 52.23,
+        "longitude": 21.01,
+        "referenceCity": "華沙（Warsaw）",
+        "referenceDate": "1945-09-02",
+        "alignment": "allied",
+        "statusKey": "allied",
+        "entityType": "sovereign_state",
+        "summary": "脫離德國佔領但疆界大幅西移：依雅爾達與波茨坦會議，波蘭東部領土併入蘇聯，西部獲德國奧德-尼斯線以東領土，建立親蘇聯之民族團結臨時政府。",
+        "sourceDataset": "World Odyssey 人工整理（1945-09-02 核心國家點位）",
+        "sources": ["參考座標：華沙（52.23°N, 21.01°E）", "歷史依據：1945 年波蘭戰後疆界西移與臨時政府史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [24.94, 60.17] },
+      "properties": {
+        "entityId": "gw-375",
+        "nameZh": "芬蘭共和國",
+        "nameEn": "Finland",
+        "year": 1945,
+        "latitude": 60.17,
+        "longitude": 24.94,
+        "referenceCity": "赫爾辛基（Helsinki）",
+        "referenceDate": "1945-09-02",
+        "alignment": "other",
+        "statusKey": "other",
+        "entityType": "sovereign_state",
+        "summary": "已退出對蘇作戰並維持獨立：1944 年 9 月簽署《莫斯科停戰協定》退出繼續戰爭，並於 1944–1945 年發動拉普蘭戰爭驅逐境內德軍；戰後維持民主獨立，但割讓卡累利阿等地予蘇聯。",
+        "sourceDataset": "World Odyssey 人工整理（1945-09-02 核心國家點位）",
+        "sources": ["參考座標：赫爾辛基（60.17°N, 24.94°E）", "歷史依據：1944–1945 年芬蘭停戰與拉普蘭戰爭史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [20.46, 44.82] },
+      "properties": {
+        "entityId": "gw-345",
+        "nameZh": "南斯拉夫（民主聯邦南斯拉夫）",
+        "nameEn": "Yugoslavia",
+        "year": 1945,
+        "latitude": 44.82,
+        "longitude": 20.46,
+        "referenceCity": "貝爾格勒（Belgrade）",
+        "referenceDate": "1945-09-02",
+        "alignment": "allied",
+        "statusKey": "allied",
+        "entityType": "sovereign_state",
+        "summary": "同盟國戰勝國：1945 年由狄托領導的人民解放軍解放全境並驅逐軸心國軍隊，戰後廢除君主制並建立南斯拉夫聯邦人民共和國。",
+        "sourceDataset": "World Odyssey 人工整理（1945-09-02 核心國家點位）",
+        "sources": ["參考座標：貝爾格勒（44.82°N, 20.46°E）", "歷史依據：1945 年南斯拉夫解放與政體轉變史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-75.7, 45.42] },
+      "properties": {
+        "entityId": "gw-20",
+        "nameZh": "加拿大自治領",
+        "nameEn": "Dominion of Canada",
+        "year": 1945,
+        "latitude": 45.42,
+        "longitude": -75.7,
+        "referenceCity": "渥太華（Ottawa）",
+        "referenceDate": "1945-09-02",
+        "alignment": "allied",
+        "statusKey": "allied",
+        "entityType": "sovereign_state",
+        "summary": "同盟國戰勝國與聯合國創始國之一。二戰期間於大西洋與歐洲戰場貢獻顯著，戰後積極參與國際秩序重建。",
+        "sourceDataset": "World Odyssey 人工整理（1945-09-02 核心國家點位）",
+        "sources": ["參考座標：渥太華（45.42°N, 75.70°W）", "歷史依據：1945 年加拿大戰勝國地位史實"]
+      }
+    }
+  ]
+}

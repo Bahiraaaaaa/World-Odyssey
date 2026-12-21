@@ -1,0 +1,110 @@
+﻿{
+    "id":  "evt-nazi-soviet-pact",
+    "type":  "event",
+    "nameZh":  "德蘇互不侵犯條約",
+    "nameEn":  "German-Soviet Non-Aggression Pact",
+    "subtitle":  "納粹德國與蘇聯簽署短期戰略協議並秘密劃分東歐勢力範圍",
+    "basicInfo":  {
+                      "date":  "1939-08-23",
+                      "periodId":  "period-1937-1939",
+                      "periodLabel":  "1937–1939｜全面戰爭的前夕",
+                      "fields":  [
+                                     {
+                                         "label":  "事件分類",
+                                         "value":  "戰爭起源"
+                                     },
+                                     {
+                                         "label":  "簽署地點",
+                                         "value":  "蘇聯莫斯科"
+                                     },
+                                     {
+                                         "label":  "主要參與方",
+                                         "value":  "納粹德國（里賓特洛甫）、蘇聯（莫洛托夫）"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "background",
+                         "title":  "歷史背景",
+                         "paragraphs":  [
+                                            "1939 年夏，德國已準備好入侵波蘭，但希特勒極力避免重演第一次世界大戰同時對抗英法與俄國的兩線作戰困境。與此同時，蘇聯領袖史達林對英法在《慕尼黑協定》中的綏靖政策深感不信任，英法蘇三國軍事談判亦因波蘭拒絕蘇軍過境而陷入僵局。",
+                                            "在此情勢下，意識形態原本水火不容的納粹德國與蘇聯，出於各自的短期現實利益迅速展開秘密外交接觸。"
+                                        ]
+                     },
+                     {
+                         "key":  "course",
+                         "title":  "事件經過",
+                         "paragraphs":  [
+                                            "1939 年 8 月 23 日，德國外交部長里賓特洛甫飛抵莫斯科，與蘇聯外交人民委員莫洛托夫正式簽署為期十年的《德蘇互不侵犯條約》。",
+                                            "公開條文承諾雙方互不侵犯並在任一方與第三國交戰時保持中立；然而真正決定東歐命運的是附帶的「秘密附加議定書」，其中明確將波蘭一分為二，並將芬蘭、愛沙尼亞、拉脫維亞、立陶宛及羅馬尼亞的比薩拉比亞劃為蘇聯勢力範圍。"
+                                        ]
+                     },
+                     {
+                         "key":  "impact",
+                         "title":  "結果與影響",
+                         "paragraphs":  [
+                                            "條約簽署僅九天後，德國便毫無後顧之憂地於 1939 年 9 月 1 日入侵波蘭，蘇聯則於 9 月 17 日從東面進軍波蘭，並在隨後數月內併吞波羅的海三國與發動對芬蘭的冬季戰爭。",
+                                            "然而這份協議並非建立在長期互信之上，雙方皆視其為爭取備戰時間的權宜之計；1941 年 6 月德國發動「巴巴羅薩行動」入侵蘇聯，條約隨即徹底破裂。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "《德蘇互不侵犯條約》是典型的權力政治（Realpolitik）交易：德國藉此換取單線作戰的戰略窗口與蘇聯的戰略物資供應；蘇聯則藉此將戰火引向西歐，同時向西推進緩衝地帶。",
+                                            "此舉徹底震驚了英、法與日本（日本當時正與蘇聯在諾門罕交戰，認為德國背棄了《反共產國際協定》），深刻重組了歐亞兩大戰場的外交版圖。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-invasion-of-poland",
+                                       "nameZh":  "德國入侵波蘭"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-germany",
+                                          "nameZh":  "德國（納粹德國）"
+                                      },
+                                      {
+                                          "id":  "country-ussr",
+                                          "nameZh":  "蘇聯"
+                                      },
+                                      {
+                                          "id":  "country-poland",
+                                          "nameZh":  "波蘭"
+                                      },
+                                      {
+                                          "id":  "country-finland",
+                                          "nameZh":  "芬蘭"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-adolf-hitler",
+                                       "nameZh":  "阿道夫·希特勒"
+                                   },
+                                   {
+                                       "id":  "ppl-joseph-stalin",
+                                       "nameZh":  "約瑟夫·史達林"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "Holocaust Encyclopedia: German-Soviet Pact",
+                        "authorOrOrg":  "United States Holocaust Memorial Museum (USHMM)",
+                        "year":  null,
+                        "url":  "https://encyclopedia.ushmm.org/content/en/article/german-soviet-pact"
+                    },
+                    {
+                        "title":  "Avalon Project: Treaty of Nonaggression Between Germany and the Union of Soviet Socialist Republics (and Secret Additional Protocol)",
+                        "authorOrOrg":  "Yale Law School",
+                        "year":  null,
+                        "url":  "https://avalon.law.yale.edu/20th_century/nonagres.asp"
+                    }
+                ]
+}

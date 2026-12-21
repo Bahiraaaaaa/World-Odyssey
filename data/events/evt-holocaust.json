@@ -1,0 +1,106 @@
+﻿{
+    "id":  "evt-holocaust",
+    "type":  "event",
+    "nameZh":  "猶太人大屠殺",
+    "nameEn":  "The Holocaust",
+    "subtitle":  "納粹德國及其合作者對歐洲猶太人實施的系統性國家級種族滅絕",
+    "basicInfo":  {
+                      "date":  "1941–1945（迫害始於 1933 年）",
+                      "periodId":  "period-1941-1942",
+                      "periodLabel":  "1941–1942｜全球戰爭形成",
+                      "fields":  [
+                                     {
+                                         "label":  "事件分類",
+                                         "value":  "人道與戰爭罪行"
+                                     },
+                                     {
+                                         "label":  "發生地點",
+                                         "value":  "納粹德國及德國佔領／控制之歐洲地區"
+                                     },
+                                     {
+                                         "label":  "主要實施方",
+                                         "value":  "納粹德國（親衛隊 SS）及其各國合作者"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "background",
+                         "title":  "歷史背景",
+                         "paragraphs":  [
+                                            "1933 年納粹黨在德國掌權後，將種族反猶太主義納入國家意識形態與法律體系。1935 年《紐倫堡法案》剝奪德國猶太人的公民權並禁止通婚；1938 年「水晶之夜」後，迫害從制度性歧視與經濟掠奪升級為公開暴力與大規模關押。",
+                                            "1939 年歐戰爆發後，隨著德國佔領波蘭與西歐，數百萬歐洲猶太人落入納粹控制之下，迫害政策逐步走向全面隔離與滅絕。"
+                                        ]
+                     },
+                     {
+                         "key":  "course",
+                         "title":  "事件經過",
+                         "paragraphs":  [
+                                            "1939 至 1941 年間，納粹在佔領區（特別是波蘭）設立封閉的「隔都」（Ghettos，如華沙隔都），將猶太人集中隔離並實施飢餓與強迫勞動政策。1941 年 6 月德國入侵蘇聯後，納粹別動隊（Einsatzgruppen）在東線佔領區對猶太平民實施大規模集體槍殺。",
+                                            "1941 年底至 1942 年 1 月「萬湖會議」後，納粹將屠殺工業化為「最終解決方案」（Final Solution），在波蘭佔領區設立奧斯威辛-比克瑙、特雷布林卡、索比堡等「滅絕營」（Extermination Camps），利用毒氣室與火葬場進行系統性屠殺；這些滅絕營與主要用於關押政治犯及強迫勞動的「集中營」（Concentration Camps）及「勞動營」在功能上有所區別。"
+                                        ]
+                     },
+                     {
+                         "key":  "impact",
+                         "title":  "結果與影響",
+                         "paragraphs":  [
+                                            "根據美國大屠殺紀念博物館（USHMM）與以色列猶太人大屠殺紀念館（Yad Vashem）等權威研究機構的估算，約有六百萬名歐洲猶太人（佔戰前歐洲猶太人口近三分之二）在猶太人大屠殺中遇難；同時，納粹政權亦對羅姆人、身心障礙者、蘇聯戰俘與政治異議者等其他群體實施了大規模迫害與屠殺。",
+                                            "戰後紐倫堡審判首度以「反人道罪」追究國家領導人與執行者的個人刑事責任，並直接促成 1948 年聯合國《防止及懲治滅絕種族罪公約》與《世界人權宣言》的誕生。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "猶太人大屠殺揭示了主權國家在極端意識形態下實施國家級種族滅絕的毀滅性能力，也暴露了 1930 至 1940 年代國際社會在難民庇護（如 1938 年埃維昂會議未能放寬移民配額）與戰時救援上的集體失靈。",
+                                            "戰後，國際社會逐步確立「人權高於絕對國家主權」的國際法原則，並深刻影響了中東政治格局與戰後國際人權制度的建構。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-invasion-of-poland",
+                                       "nameZh":  "德國入侵波蘭"
+                                   },
+                                   {
+                                       "id":  "evt-operation-barbarossa",
+                                       "nameZh":  "巴巴羅薩作戰"
+                                   },
+                                   {
+                                       "id":  "evt-vichy-france",
+                                       "nameZh":  "維琪法國政權成立"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-germany",
+                                          "nameZh":  "德國（納粹德國）"
+                                      },
+                                      {
+                                          "id":  "country-poland",
+                                          "nameZh":  "波蘭"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-adolf-hitler",
+                                       "nameZh":  "阿道夫·希特勒"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "Holocaust Encyclopedia: Introduction to the Holocaust",
+                        "authorOrOrg":  "United States Holocaust Memorial Museum (USHMM)",
+                        "year":  null,
+                        "url":  "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust"
+                    },
+                    {
+                        "title":  "About the Holocaust: Key Facts",
+                        "authorOrOrg":  "Yad Vashem – The World Holocaust Remembrance Center",
+                        "year":  null,
+                        "url":  "https://www.yadvashem.org/holocaust/about.html"
+                    }
+                ]
+}

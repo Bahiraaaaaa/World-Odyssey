@@ -1,0 +1,75 @@
+{
+  "id": "ppl-charles-de-gaulle",
+  "type": "person",
+  "nameZh": "夏爾·戴高樂",
+  "nameEn": "Charles de Gaulle",
+  "subtitle": "自由法國領袖，拒絕向德國投降並領導法國重返同盟國戰勝國行列",
+  "basicInfo": {
+    "date": "1890–1970",
+    "periodId": "period-1939-1941",
+    "periodLabel": "活躍於 1940–1949",
+    "fields": [
+      { "label": "國籍", "value": "法國" },
+      { "label": "主要職務", "value": "自由法國領袖、法蘭西共和國臨時政府主席（1944–1946）" }
+    ]
+  },
+  "sections": [
+    {
+      "key": "biography",
+      "title": "人物簡介",
+      "paragraphs": [
+        "夏爾·戴高樂（1890–1970），法國軍事將領與政治家。1940 年法國戰敗後流亡倫敦，創立並領導「自由法國」運動，1944 年法國解放後出任臨時政府主席。"
+      ]
+    },
+    {
+      "key": "roleInWar",
+      "title": "戰爭中的角色",
+      "paragraphs": [
+        "在貝當政府簽署停戰協定並成立維琪政權之際，戴高樂堅持法國並未戰敗，透過「自由法國」組織海外殖民地軍隊與法國本土地下抵抗運動（Résistance），使法國始終維持對軸心國作戰的合法代表。"
+      ]
+    },
+    {
+      "key": "keyDecisions",
+      "title": "重要決策",
+      "paragraphs": [
+        "1940 年 6 月 18 日於倫敦 BBC 發表著名廣播演說號召法國軍民繼續抵抗；整合法屬赤道非洲與北非抵抗力量；1944 年 8 月率自由法國部隊進入並解放巴黎，隨即成立臨時政府恢復共和國憲政。"
+      ]
+    },
+    {
+      "key": "historicalImpact",
+      "title": "歷史影響",
+      "paragraphs": [
+        "憑藉戴高樂的外交堅持，法國在 1945 年得以擺脫維琪政權陰影，以戰勝國身分取得聯合國安理會常任理事國席位及德國佔領區，並塑造了戰後法國強調國家獨立自主的外交傳統。"
+      ]
+    }
+  ],
+  "related": {
+    "events": [
+      { "id": "evt-fall-of-france", "nameZh": "法國戰役與法國投降" },
+      { "id": "evt-vichy-france", "nameZh": "維琪法國政權成立" },
+      { "id": "evt-normandy-landings", "nameZh": "諾曼第登陸" },
+      { "id": "evt-un-charter", "nameZh": "聯合國憲章簽署與聯合國成立" }
+    ],
+    "countries": [
+      { "id": "country-france", "nameZh": "法國（法蘭西共和國）" },
+      { "id": "country-uk", "nameZh": "英國" }
+    ],
+    "people": [
+      { "id": "ppl-winston-churchill", "nameZh": "溫斯頓·邱吉爾" }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Imperial War Museums: Charles de Gaulle And Free France",
+      "authorOrOrg": "Imperial War Museums (IWM)",
+      "year": null,
+      "url": "https://www.iwm.org.uk/history/how-france-was-liberated-in-1944"
+    },
+    {
+      "title": "UK Parliament / Archives: General de Gaulle's Appeal of 18 June 1940",
+      "authorOrOrg": "The National Archives, United Kingdom",
+      "year": null,
+      "url": "https://www.nationalarchives.gov.uk/education/resources/world-war-two/"
+    }
+  ]
+}

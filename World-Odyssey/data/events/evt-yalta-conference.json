@@ -1,0 +1,129 @@
+﻿{
+    "id":  "evt-yalta-conference",
+    "type":  "event",
+    "nameZh":  "雅爾達會議",
+    "nameEn":  "Yalta Conference",
+    "subtitle":  "美、英、蘇三巨頭於克里米亞協商德國戰後處置、東歐政局與對日參戰",
+    "basicInfo":  {
+                      "date":  "1945-02-04 至 1945-02-11",
+                      "periodId":  "period-1945-1949",
+                      "periodLabel":  "1945–1949｜戰後秩序與世界重組",
+                      "fields":  [
+                                     {
+                                         "label":  "事件分類",
+                                         "value":  "外交與國際關係"
+                                     },
+                                     {
+                                         "label":  "會議地點",
+                                         "value":  "蘇聯克里米亞雅爾達（里瓦幾亞宮）"
+                                     },
+                                     {
+                                         "label":  "主要參與方",
+                                         "value":  "美國（羅斯福）、英國（邱吉爾）、蘇聯（史達林）"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "background",
+                         "title":  "歷史背景",
+                         "paragraphs":  [
+                                            "1945 年 2 月，蘇聯紅軍已推進至距離柏林僅數十公里的奧德河畔，西線盟軍亦準備渡過萊茵河攻入德國本土。隨著納粹德國戰敗已成定局，美、英、蘇三國領袖亟需針對德國戰後治理、解放區政府組成、聯合國籌建及對日作戰等關鍵議題達成政治協議。"
+                                        ]
+                     },
+                     {
+                         "key":  "course",
+                         "title":  "事件經過",
+                         "paragraphs":  [
+                                            "1945 年 2 月 4 日至 11 日，羅斯福、邱吉爾與史達林在雅爾達舉行高峰會。三方就戰後德國劃分為美、英、蘇（並邀請法國加入）四國軍事佔領區達成協議，並同意徹底解除德國武裝與追究戰爭罪犯。",
+                                            "在東歐與波蘭問題上，三方同意將波蘭東部邊界大致依「寇松線」劃歸蘇聯，並以德國東部領土補償波蘭；雖發表《關於被解放歐洲的宣言》承諾舉行自由選舉，但蘇聯實際主導了親蘇波蘭臨時政府的重組。此外，蘇聯秘密承諾在德國投降後兩至三個月內對日宣戰，並換取外蒙古維持現狀及恢復俄國在滿洲的若干權益；三方亦就聯合國安理會常任理事國否決權達成共識。"
+                                        ]
+                     },
+                     {
+                         "key":  "impact",
+                         "title":  "結果與影響",
+                         "paragraphs":  [
+                                            "雅爾達會議奠定了戰後聯合國成立與德國分區佔領的框架，也確保了蘇聯於 1945 年 8 月對日參戰。",
+                                            "然而，會議中關於東歐「自由選舉」的政治承諾在戰後並未真正落實，蘇聯藉著紅軍駐紮優勢在波蘭及東歐各國建立共產黨主導政權，使東歐國家喪失實質政治自主權。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "雅爾達會議常被誤解為美蘇「直接瓜分全世界」，但實際上三國領袖是在各自軍隊實質控制範圍的現實基礎上進行妥協：羅斯福優先考量聯合國成立與蘇聯對日參戰以減少美軍傷亡；邱吉爾力保大英帝國與西歐利益；史達林則致力於建立蘇聯西部的安全緩衝帶。",
+                                            "會議雖維持了戰時大聯盟的表面合作，卻因雙方對「民主」與「安全」定義的根本分歧，成為戰後冷戰對峙的重要外交起點。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-potsdam-conference",
+                                       "nameZh":  "波茨坦會議"
+                                   },
+                                   {
+                                       "id":  "evt-un-charter",
+                                       "nameZh":  "聯合國憲章簽署與聯合國成立"
+                                   },
+                                   {
+                                       "id":  "evt-japanese-surrender",
+                                       "nameZh":  "日本投降與第二次世界大戰結束"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-roc",
+                                          "nameZh":  "中華民國"
+                                      },
+                                      {
+                                          "id":  "country-germany",
+                                          "nameZh":  "德國（納粹德國）"
+                                      },
+                                      {
+                                          "id":  "country-uk",
+                                          "nameZh":  "英國"
+                                      },
+                                      {
+                                          "id":  "country-ussr",
+                                          "nameZh":  "蘇聯"
+                                      },
+                                      {
+                                          "id":  "country-usa",
+                                          "nameZh":  "美國"
+                                      },
+                                      {
+                                          "id":  "country-poland",
+                                          "nameZh":  "波蘭"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-joseph-stalin",
+                                       "nameZh":  "約瑟夫·史達林"
+                                   },
+                                   {
+                                       "id":  "ppl-winston-churchill",
+                                       "nameZh":  "溫斯頓·邱吉爾"
+                                   },
+                                   {
+                                       "id":  "ppl-franklin-roosevelt",
+                                       "nameZh":  "富蘭克林·羅斯福"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "Milestones in the History of U.S. Foreign Relations: The Yalta Conference, 1945",
+                        "authorOrOrg":  "Office of the Historian, U.S. Department of State",
+                        "year":  null,
+                        "url":  "https://history.state.gov/milestones/1937-1945/yalta-conf"
+                    },
+                    {
+                        "title":  "The National Archives (UK): Yalta Conference",
+                        "authorOrOrg":  "The National Archives, United Kingdom",
+                        "year":  null,
+                        "url":  "https://www.nationalarchives.gov.uk/education/resources/cold-war-on-file/yalta-conference/"
+                    }
+                ]
+}

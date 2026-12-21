@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0",
+  "type": "person",
+  "entries": [
+    {
+      "id": "ppl-chiang-kai-shek",
+      "type": "person",
+      "nameZh": "蔣中正",
+      "nameEn": "Chiang Kai-shek",
+      "subtitle": "中華民國國民政府軍事委員會委員長、二戰中國戰區最高統帥"
+    },
+    {
+      "id": "ppl-adolf-hitler",
+      "type": "person",
+      "nameZh": "阿道夫·希特勒",
+      "nameEn": "Adolf Hitler",
+      "subtitle": "納粹德國元首，發動歐洲戰爭並主導猶太人大屠殺"
+    },
+    {
+      "id": "ppl-benito-mussolini",
+      "type": "person",
+      "nameZh": "貝尼托·墨索里尼",
+      "nameEn": "Benito Mussolini",
+      "subtitle": "義大利法西斯政權領袖，帶領義大利加入軸心國並於 1943 年下台"
+    },
+    {
+      "id": "ppl-hideki-tojo",
+      "type": "person",
+      "nameZh": "東條英機",
+      "nameEn": "Hideki Tojo",
+      "subtitle": "日本陸軍大將與戰時內閣總理大臣，主導對美英開戰決策"
+    },
+    {
+      "id": "ppl-joseph-stalin",
+      "type": "person",
+      "nameZh": "約瑟夫·史達林",
+      "nameEn": "Joseph Stalin",
+      "subtitle": "蘇聯最高領袖，領導蘇聯贏得蘇德戰爭並主導戰後東歐勢力範圍"
+    },
+    {
+      "id": "ppl-winston-churchill",
+      "type": "person",
+      "nameZh": "溫斯頓·邱吉爾",
+      "nameEn": "Winston Churchill",
+      "subtitle": "英國戰時首相，領導英國度過不列顛戰役並協調美蘇反法西斯同盟"
+    },
+    {
+      "id": "ppl-franklin-roosevelt",
+      "type": "person",
+      "nameZh": "富蘭克林·羅斯福",
+      "nameEn": "Franklin D. Roosevelt",
+      "subtitle": "美國第 32 任總統，推動租借法案並規劃戰後聯合國體系"
+    },
+    {
+      "id": "ppl-harry-truman",
+      "type": "person",
+      "nameZh": "哈瑞·杜魯門",
+      "nameEn": "Harry S. Truman",
+      "subtitle": "美國第 33 任總統，主導波茨坦會議、對日使用原子彈及戰後歐洲政策"
+    },
+    {
+      "id": "ppl-charles-de-gaulle",
+      "type": "person",
+      "nameZh": "夏爾·戴高樂",
+      "nameEn": "Charles de Gaulle",
+      "subtitle": "自由法國領袖，拒絕向德國投降並領導法國重返同盟國戰勝國行列"
+    },
+    {
+      "id": "ppl-dwight-eisenhower",
+      "type": "person",
+      "nameZh": "德懷特·艾森豪",
+      "nameEn": "Dwight D. Eisenhower",
+      "subtitle": "盟軍歐洲戰區最高司令，指揮諾曼第登陸並迫使納粹德國投降"
+    }
+  ]
+}

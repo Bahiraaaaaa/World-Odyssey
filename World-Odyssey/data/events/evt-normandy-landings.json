@@ -1,0 +1,121 @@
+﻿{
+    "id":  "evt-normandy-landings",
+    "type":  "event",
+    "nameZh":  "諾曼第登陸",
+    "nameEn":  "Normandy Landings (D-Day)",
+    "subtitle":  "盟軍發動「大君主作戰」登陸法國諾曼第，成功開闢西歐第二戰場",
+    "basicInfo":  {
+                      "date":  "1944-06-06",
+                      "periodId":  "period-1943-1945",
+                      "periodLabel":  "1943–1945｜軸心國瓦解與戰爭結束",
+                      "fields":  [
+                                     {
+                                         "label":  "事件分類",
+                                         "value":  "軍事戰役"
+                                     },
+                                     {
+                                         "label":  "發生地點",
+                                         "value":  "法國諾曼第沿岸（猶他、奧馬哈、黃金、朱諾、劍灘）"
+                                     },
+                                     {
+                                         "label":  "主要參與方",
+                                         "value":  "美國、英國、加拿大及其他盟軍部隊、納粹德國"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "background",
+                         "title":  "歷史背景",
+                         "paragraphs":  [
+                                            "自 1941 年德蘇開戰以來，蘇聯不斷敦促英美在西歐開闢第二戰場以分擔東線壓力。1943 年底德黑蘭會議上，美、英、蘇三國領袖正式敲定於 1944 年春夏之交發動跨海登陸法國的「大君主作戰」（Operation Overlord）。",
+                                            "為防範盟軍登陸，德國沿法國與低地國海岸修築了「大西洋壁壘」防禦工事，並由隆美爾與倫德施泰特負責西線防務；盟軍則在艾森豪將軍統一指揮下，於英國集結龐大兩棲艦隊與多國部隊，並實施欺敵計畫誤導德軍判斷登陸地點。"
+                                        ]
+                     },
+                     {
+                         "key":  "course",
+                         "title":  "事件經過",
+                         "paragraphs":  [
+                                            "1944 年 6 月 6 日（D-Day）凌晨，盟軍空降部隊率先空降諾曼第內陸奪取橋樑與交通要道；隨後，美、英、加及自由法國等盟軍部隊在龐大海軍艦砲與空軍掩護下，強行登陸猶他、奧馬哈、黃金、朱諾與劍灘五處灘頭。",
+                                            "儘管在奧馬哈海灘遭遇德軍猛烈抵抗並付出重大傷亡，盟軍仍在當天結束前成功建立穩固的灘頭陣地。在隨後兩個月的諾曼第戰役中，盟軍克服地形障礙並於 7 月底發動「眼鏡蛇行動」突破德軍防線，最終於 8 月 25 日解放巴黎（整個法國的全面解放則持續至 1944 年底至 1945 年初）。"
+                                        ]
+                     },
+                     {
+                         "key":  "impact",
+                         "title":  "結果與影響",
+                         "paragraphs":  [
+                                            "諾曼第登陸使德國徹底陷入東、西兩線同時承受壓倒性進攻的絕境。在蘇聯紅軍於東線發動「巴格拉基昂行動」重創德軍中央集團軍的同時，西線盟軍亦一路推進至德國邊境，加速了納粹德國在 1945 年 5 月的全面潰敗與投降。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "諾曼第登陸是美、英、加等多國軍事整合與指揮協同的典範，也兌現了西方盟國對蘇聯的戰略承諾，維繫了反法西斯大聯盟在戰爭末期的合作。",
+                                            "從戰後歐洲權力格局來看，西歐第二戰場的成功開闢確保了西歐各國由美英法軍隊解放並納入西方民主陣營，為戰後冷戰時期歐洲的東西分界奠定了軍事地理基礎。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-fall-of-france",
+                                       "nameZh":  "法國戰役與法國投降"
+                                   },
+                                   {
+                                       "id":  "evt-vichy-france",
+                                       "nameZh":  "維琪法國政權成立"
+                                   },
+                                   {
+                                       "id":  "evt-battle-of-stalingrad",
+                                       "nameZh":  "史達林格勒戰役"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-germany",
+                                          "nameZh":  "德國（納粹德國）"
+                                      },
+                                      {
+                                          "id":  "country-uk",
+                                          "nameZh":  "英國"
+                                      },
+                                      {
+                                          "id":  "country-usa",
+                                          "nameZh":  "美國"
+                                      },
+                                      {
+                                          "id":  "country-france",
+                                          "nameZh":  "法國"
+                                      },
+                                      {
+                                          "id":  "country-canada",
+                                          "nameZh":  "加拿大"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-charles-de-gaulle",
+                                       "nameZh":  "夏爾·戴高樂"
+                                   },
+                                   {
+                                       "id":  "ppl-dwight-eisenhower",
+                                       "nameZh":  "德懷特·艾森豪"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "Imperial War Museums: The 10 Things You Need To Know About D-Day",
+                        "authorOrOrg":  "Imperial War Museums (IWM)",
+                        "year":  null,
+                        "url":  "https://www.iwm.org.uk/history/the-10-things-you-need-to-know-about-d-day"
+                    },
+                    {
+                        "title":  "The National WWII Museum: D-Day, the Allies Invade Europe",
+                        "authorOrOrg":  "The National WWII Museum",
+                        "year":  null,
+                        "url":  "https://www.nationalww2museum.org/war/articles/d-day-allies-invade-europe"
+                    }
+                ]
+}

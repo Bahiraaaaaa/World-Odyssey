@@ -1,0 +1,118 @@
+﻿{
+    "id":  "evt-nato-established",
+    "type":  "event",
+    "nameZh":  "北大西洋公約組織成立",
+    "nameEn":  "Establishment of NATO",
+    "subtitle":  "美、加與西歐十國簽署《北大西洋公約》，制度化跨大西洋集體防衛同盟",
+    "basicInfo":  {
+                      "date":  "1949-04-04",
+                      "periodId":  "period-1945-1949",
+                      "periodLabel":  "1945–1949｜戰後秩序與世界重組",
+                      "fields":  [
+                                     {
+                                         "label":  "事件分類",
+                                         "value":  "戰後秩序"
+                                     },
+                                     {
+                                         "label":  "簽署地點",
+                                         "value":  "美國華盛頓哥倫比亞特區"
+                                     },
+                                     {
+                                         "label":  "主要參與方",
+                                         "value":  "美國、加拿大、英國、法國等 12 個創始成員國"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "background",
+                         "title":  "歷史背景",
+                         "paragraphs":  [
+                                            "第二次世界大戰結束後，美蘇戰時同盟迅速瓦解。1947 年美國提出杜魯門主義與馬歇爾計畫以遏止共產主義擴張並協助西歐經濟重建；1948 年 2 月捷克斯洛伐克發生共產黨政變，6 月蘇聯發動柏林封鎖，西歐國家面臨嚴峻的安全焦慮。",
+                                            "1948 年 3 月，英、法、比、荷、盧五國先簽署《布魯塞爾條約》建立西歐集體防務合作，並進一步尋求美國與加拿大的正式軍事安全保證。"
+                                        ]
+                     },
+                     {
+                         "key":  "course",
+                         "title":  "事件經過",
+                         "paragraphs":  [
+                                            "經過跨大西洋外交談判，1949 年 4 月 4 日，美國、加拿大、英國、法國、義大利、比利時、荷蘭、盧森堡、挪威、丹麥、冰島與葡萄牙共 12 國外交部長在華盛頓正式簽署《北大西洋公約》，成立北大西洋公約組織（NATO）。",
+                                            "公約最核心的條款為「第五條」（Article 5）集體防衛原則：任何締約國在歐洲或北美遭受武裝攻擊時，應視為對全體締約國的攻擊，各國將採取必要行動（包含使用武力）協助受攻擊方。"
+                                        ]
+                     },
+                     {
+                         "key":  "impact",
+                         "title":  "結果與影響",
+                         "paragraphs":  [
+                                            "北約的成立標誌著美國徹底告別戰前孤立主義，在和平時期首次與歐洲國家建立永久性軍事同盟，並將西方陣營的軍事合作制度化。",
+                                            "1955 年聯邦德國（西德）加入北約後，蘇聯隨即於同年 5 月聯合東歐社會主義國家成立《華沙公約組織》（必須區分 1949 年北約成立與 1955 年華約成立的時間先後），歐洲正式進入兩大軍事集團長期對峙的冷戰格局。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "北約是在戰後安全困境下誕生的冷戰同盟（而非二戰期間的軍事同盟）。對西歐而言，北約不僅提供了美國的核保護傘與常規軍事威懾以抗衡蘇聯，也在歐洲內部創造了穩定的安全環境，使西歐各國得以放下歷史宿怨推進經濟整合。",
+                                            "對美國與加拿大而言，跨大西洋集體防衛體系確保了北美與西歐的戰略連動，深刻塑造了自 1949 年延續至今的歐美安全架構。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-potsdam-conference",
+                                       "nameZh":  "波茨坦會議"
+                                   },
+                                   {
+                                       "id":  "evt-un-charter",
+                                       "nameZh":  "聯合國憲章簽署與聯合國成立"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-uk",
+                                          "nameZh":  "英國"
+                                      },
+                                      {
+                                          "id":  "country-usa",
+                                          "nameZh":  "美國"
+                                      },
+                                      {
+                                          "id":  "country-italy",
+                                          "nameZh":  "義大利"
+                                      },
+                                      {
+                                          "id":  "country-france",
+                                          "nameZh":  "法國"
+                                      },
+                                      {
+                                          "id":  "country-canada",
+                                          "nameZh":  "加拿大"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-harry-truman",
+                                       "nameZh":  "哈瑞·杜魯門"
+                                   },
+                                   {
+                                       "id":  "ppl-dwight-eisenhower",
+                                       "nameZh":  "德懷特·艾森豪"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "NATO: A Short History of NATO",
+                        "authorOrOrg":  "North Atlantic Treaty Organization (NATO)",
+                        "year":  null,
+                        "url":  "https://www.nato.int/cps/en/natohq/declassified_139339.htm"
+                    },
+                    {
+                        "title":  "Milestones in the History of U.S. Foreign Relations: North Atlantic Treaty Organization (NATO), 1949",
+                        "authorOrOrg":  "Office of the Historian, U.S. Department of State",
+                        "year":  null,
+                        "url":  "https://history.state.gov/milestones/1945-1952/nato"
+                    }
+                ]
+}

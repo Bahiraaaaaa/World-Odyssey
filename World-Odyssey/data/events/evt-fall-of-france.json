@@ -1,0 +1,118 @@
+﻿{
+    "id":  "evt-fall-of-france",
+    "type":  "event",
+    "nameZh":  "法國戰役與法國投降",
+    "nameEn":  "Battle of France and the Fall of France",
+    "subtitle":  "德軍閃擊西歐與低地國家，法國簽署停戰協定並分裂為維琪政權與自由法國",
+    "basicInfo":  {
+                      "date":  "1940-05-10 至 1940-06-22",
+                      "periodId":  "period-1939-1941",
+                      "periodLabel":  "1939–1941｜歐洲戰爭與軸心國擴張",
+                      "fields":  [
+                                     {
+                                         "label":  "事件分類",
+                                         "value":  "軍事戰役"
+                                     },
+                                     {
+                                         "label":  "發生地點",
+                                         "value":  "荷蘭、比利時、盧森堡、法蘭西第三共和國"
+                                     },
+                                     {
+                                         "label":  "主要參與方",
+                                         "value":  "納粹德國、義大利、法國、英國、比利時、荷蘭"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "background",
+                         "title":  "歷史背景",
+                         "paragraphs":  [
+                                            "1939 年 9 月英法對德宣戰後，西線進入長達數月的「假戰」對峙。英法聯軍高度依賴沿德法邊境構築的「馬奇諾防線」，預期在比利時境內進行防禦性消耗戰。",
+                                            "然而德國在佔領丹麥與挪威（1940 年 4 月）確保北翼與鐵礦供應後，決定採納曼施坦因計畫，將裝甲主力集中於盟軍視為天然屏障的阿登森林地區，企圖繞過馬奇諾防線一舉包圍英法主力。"
+                                        ]
+                     },
+                     {
+                         "key":  "course",
+                         "title":  "事件經過",
+                         "paragraphs":  [
+                                            "1940 年 5 月 10 日，德軍同時入侵荷蘭、比利時與盧森堡，誘使英法聯軍主力北上進入比利時；與此同時，德軍裝甲部隊成功穿越阿登森林並強渡馬斯河，直撲英吉利海峽，將北上的英法聯軍切斷包圍。",
+                                            "面對崩潰危機，英法聯軍於 5 月 26 日至 6 月 4 日發動「發電機行動」（敦克爾克撤退），成功將約 33.8 萬名英法及盟軍士兵經海路撤回英國本土。6 月 10 日義大利趁勢對英法宣戰，6 月 14 日德軍進入不設防的巴黎。6 月 22 日，貝當元帥領導的法國政府在貢比涅森林與德國簽署《第二次貢比涅停戰協定》。"
+                                        ]
+                     },
+                     {
+                         "key":  "impact",
+                         "title":  "結果與影響",
+                         "paragraphs":  [
+                                            "法國本土隨即被劃分為兩部分：北部與大西洋沿岸由德國直接軍事佔領，南部則成立由貝當領導、與軸心國合作的「維琪法國」政權，法蘭西第三共和國告終。",
+                                            "與此同時，流亡倫敦的夏爾·戴高樂將軍於 6 月 18 日發表廣播演說，號召建立「自由法國」繼續抗戰；敦克爾克撤退保存了英國陸軍的有生力量，使英國得以在隨後的不列顛空戰中獨立支撐西線戰局。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "法國的迅速潰敗徹底顛覆了歐洲大陸的均勢，德國成為歐陸霸權，英國則陷入孤立無援的境地，促使邱吉爾政府更加積極尋求美國的物資與外交支持（如後續的驅逐艦換基地協議與租借法案）。",
+                                            "此外，維琪法國與自由法國的並存，使法國龐大的海外殖民地（如法屬北非、法屬印度支那）成為同盟國與軸心國外交爭奪與軍事衝突的焦點，日本亦藉機於 1940 年 9 月進駐法屬印度支那北部。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-invasion-of-poland",
+                                       "nameZh":  "德國入侵波蘭"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-germany",
+                                          "nameZh":  "德國（納粹德國）"
+                                      },
+                                      {
+                                          "id":  "country-uk",
+                                          "nameZh":  "英國"
+                                      },
+                                      {
+                                          "id":  "country-italy",
+                                          "nameZh":  "義大利"
+                                      },
+                                      {
+                                          "id":  "country-france",
+                                          "nameZh":  "法國"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-adolf-hitler",
+                                       "nameZh":  "阿道夫·希特勒"
+                                   },
+                                   {
+                                       "id":  "ppl-benito-mussolini",
+                                       "nameZh":  "貝尼托·墨索里尼"
+                                   },
+                                   {
+                                       "id":  "ppl-winston-churchill",
+                                       "nameZh":  "溫斯頓·邱吉爾"
+                                   },
+                                   {
+                                       "id":  "ppl-charles-de-gaulle",
+                                       "nameZh":  "夏爾·戴高樂"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "Holocaust Encyclopedia: German Invasion of Western Europe, May 1940",
+                        "authorOrOrg":  "United States Holocaust Memorial Museum (USHMM)",
+                        "year":  null,
+                        "url":  "https://encyclopedia.ushmm.org/content/en/article/german-invasion-of-western-europe-may-1940"
+                    },
+                    {
+                        "title":  "Fall of France: Operation Dynamo and the Evacuation of Dunkirk",
+                        "authorOrOrg":  "English Heritage",
+                        "year":  null,
+                        "url":  "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/fall-of-france/"
+                    }
+                ]
+}

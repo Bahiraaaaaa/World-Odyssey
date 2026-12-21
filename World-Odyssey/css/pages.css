@@ -1,0 +1,961 @@
+/*
+ * World Odyssey - Page Styles
+ * 首頁主視覺、五大檔案入口與內頁開發中框架樣式
+ */
+
+/* =========================================
+   首頁主視覺（古書扉頁 + 古地圖裝飾）
+   ========================================= */
+.hero-folio {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--parchment-light);
+  border: 2px solid var(--ink-deep);
+  box-shadow: var(--shadow-paper);
+  margin-bottom: 3rem;
+}
+
+.hero-atlas-bg {
+  position: absolute;
+  inset: 0;
+  color: var(--gold-dark);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-atlas-bg svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.hero-frame {
+  position: relative;
+  z-index: 1;
+  margin: 6px;
+  padding: 2.75rem 3rem 2.6rem;
+  border: 1px solid var(--gold);
+  background: rgba(246, 238, 217, 0.72);
+}
+
+.hero-top-meta {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 1.15rem;
+}
+
+.archival-label {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  color: var(--gold-dark);
+  padding: 0.25rem 0.65rem;
+  border: 1px solid rgba(122, 90, 36, 0.55);
+  background-color: rgba(239, 226, 196, 0.85);
+}
+
+/* 復古朱紅蠟封印章 */
+.wax-seal {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background-color: var(--vermilion);
+  border: 2px solid var(--vermilion-dark);
+  box-shadow:
+    inset 0 0 0 3px rgba(246, 238, 217, 0.22),
+    inset 0 -3px 8px rgba(44, 10, 6, 0.45),
+    0 4px 10px rgba(33, 22, 14, 0.24);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-7deg);
+  flex-shrink: 0;
+}
+
+.wax-seal-inner {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  border: 1px dashed rgba(246, 238, 217, 0.68);
+  color: var(--parchment-light);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.05;
+  font-family: var(--font-mono);
+}
+
+.wax-seal-top {
+  font-size: 0.58rem;
+  letter-spacing: 0.18em;
+  opacity: 0.85;
+  margin-bottom: 0.12rem;
+}
+
+.wax-seal-year {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.wax-seal-dash {
+  font-size: 0.62rem;
+  line-height: 0.7;
+  opacity: 0.8;
+}
+
+.hero-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.35rem, 5.2vw, 3.8rem);
+  line-height: 1.08;
+  letter-spacing: 0.05em;
+  color: var(--ink-deep);
+}
+
+.hero-subtitle {
+  margin: 0.65rem 0 0;
+  font-size: clamp(1.15rem, 2.3vw, 1.55rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--vermilion-dark);
+}
+
+.hero-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  max-width: 440px;
+  margin: 1.4rem 0 1.25rem;
+  color: var(--gold);
+}
+
+.divider-line {
+  flex: 1;
+  height: 1px;
+  background-color: var(--gold);
+}
+
+.divider-diamond {
+  font-size: 0.85rem;
+}
+
+.hero-intro {
+  max-width: 64ch;
+  margin: 0;
+  font-size: 1.03rem;
+  color: var(--ink-body);
+}
+
+.hero-actions {
+  margin-top: 1.8rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.4rem;
+}
+
+.cta-scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.65rem 1.25rem;
+  text-decoration: none;
+  background-color: var(--ink-deep);
+  color: var(--parchment-light);
+  border: 1px solid var(--gold);
+  box-shadow: inset 0 0 0 2px rgba(200, 162, 85, 0.22);
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.cta-scroll:hover,
+.cta-scroll:focus-visible {
+  background-color: var(--vermilion-dark);
+  transform: translateY(-1px);
+}
+
+.hero-range-note {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  border-left: 2px solid var(--gold);
+  padding-left: 0.7rem;
+}
+
+/* =========================================
+   五大功能入口（檔案索引卡）
+   ========================================= */
+.portals-section {
+  scroll-margin-top: 86px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 1.85rem;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.22em;
+  color: var(--gold-dark);
+  margin-bottom: 0.3rem;
+}
+
+.section-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 2.8vw, 2rem);
+  letter-spacing: 0.08em;
+  color: var(--ink-deep);
+}
+
+.section-desc {
+  margin: 0.45rem 0 0;
+  font-size: 0.94rem;
+  color: var(--ink-muted);
+}
+
+/* 桌面 6 欄平衡佈局：上排 3 張、下排 2 張 */
+.portals-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1.35rem;
+}
+
+.portal-card--span2 {
+  grid-column: span 2;
+}
+
+.portal-card--span3 {
+  grid-column: span 3;
+}
+
+.portal-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1.35rem 1.4rem 1.25rem;
+  text-decoration: none;
+  background-color: var(--parchment-light);
+  border: 1.5px solid var(--ink-deep);
+  outline: 1px solid rgba(157, 118, 50, 0.55);
+  outline-offset: -5px;
+  box-shadow: var(--shadow-card);
+  color: var(--ink-body);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.portal-card:hover,
+.portal-card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+  background-color: #fbf4e3;
+  border-color: var(--vermilion-dark);
+  outline-color: var(--gold);
+}
+
+.portal-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-bottom: 0.7rem;
+  margin-bottom: 0.95rem;
+  border-bottom: 1px dashed rgba(122, 90, 36, 0.55);
+}
+
+.folio-code {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  color: var(--gold-dark);
+  font-weight: 700;
+}
+
+.stamp-mini {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: var(--vermilion);
+  border: 1px solid var(--vermilion);
+  padding: 0.06rem 0.42rem;
+  transform: rotate(-3deg);
+  background-color: rgba(146, 45, 36, 0.06);
+}
+
+.portal-icon-wrap {
+  width: 52px;
+  height: 52px;
+  padding: 0.5rem;
+  margin-bottom: 0.9rem;
+  border: 1px solid var(--gold);
+  background-color: var(--parchment);
+  color: var(--ink-deep);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.portal-card:hover .portal-icon-wrap,
+.portal-card:focus-visible .portal-icon-wrap {
+  background-color: var(--ink-deep);
+  color: var(--gold-light);
+  border-color: var(--vermilion);
+}
+
+.portal-icon-wrap svg {
+  width: 100%;
+  height: 100%;
+}
+
+.portal-title-zh {
+  margin: 0;
+  font-size: 1.32rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-deep);
+}
+
+.portal-title-en {
+  margin: 0.12rem 0 0.7rem;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  letter-spacing: 0.05em;
+  color: var(--gold-dark);
+  font-style: italic;
+}
+
+.portal-desc {
+  margin: 0 0 1.15rem;
+  font-size: 0.93rem;
+  color: var(--ink-body);
+  flex: 1;
+}
+
+.portal-enter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--vermilion-dark);
+  border-top: 1px solid rgba(122, 90, 36, 0.3);
+  padding-top: 0.65rem;
+}
+
+.portal-card:hover .portal-enter,
+.portal-card:focus-visible .portal-enter {
+  color: var(--vermilion);
+}
+
+/* =========================================
+   五大內頁框架（卷宗紙張樣式）
+   ========================================= */
+.dossier-sheet {
+  position: relative;
+  max-width: 840px;
+  margin: 0.4rem auto 0;
+  padding: 2.4rem 2.6rem 2rem;
+  background-color: var(--parchment-light);
+  border: 2px solid var(--ink-deep);
+  outline: 1px solid var(--gold);
+  outline-offset: -8px;
+  box-shadow: var(--shadow-paper);
+}
+
+.dossier-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.dossier-title {
+  margin: 0.35rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3.6vw, 2.45rem);
+  letter-spacing: 0.06em;
+  color: var(--ink-deep);
+}
+
+.dossier-subtitle {
+  margin: 0.15rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--gold-dark);
+}
+
+/* 朱紅開發中印記 */
+.dev-stamp {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.48rem 0.95rem;
+  border: 2.5px solid var(--vermilion);
+  color: var(--vermilion);
+  background-color: rgba(146, 45, 36, 0.06);
+  transform: rotate(-6deg);
+  flex-shrink: 0;
+  line-height: 1.15;
+}
+
+.dev-stamp span {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.dev-stamp small {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  margin-top: 0.15rem;
+}
+
+.dossier-rule {
+  height: 1px;
+  margin: 1.35rem 0 1.5rem;
+  background-color: var(--gold);
+  border-bottom: 1px solid rgba(44, 29, 18, 0.2);
+}
+
+.dossier-body {
+  font-size: 1rem;
+  color: var(--ink-body);
+}
+
+.dossier-lead {
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--ink-deep);
+  margin-top: 0;
+}
+
+.dossier-notice {
+  margin-top: 1.35rem;
+  padding: 0.9rem 1.1rem;
+  background-color: var(--parchment);
+  border-left: 4px solid var(--vermilion);
+  border-top: 1px solid rgba(122, 90, 36, 0.35);
+  border-right: 1px solid rgba(122, 90, 36, 0.35);
+  border-bottom: 1px solid rgba(122, 90, 36, 0.35);
+  font-size: 0.94rem;
+}
+
+.dossier-footer {
+  margin-top: 2rem;
+  padding-top: 1.1rem;
+  border-top: 1px dashed rgba(122, 90, 36, 0.6);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.dossier-nav-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.48rem 0.95rem;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-deep);
+  border: 1px solid var(--gold-dark);
+  background-color: var(--parchment);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dossier-nav-link:hover,
+.dossier-nav-link:focus-visible {
+  background-color: var(--ink-deep);
+  color: var(--parchment-light);
+}
+
+/* =========================================
+   響應式版面調整（平板 / 手機）
+   ========================================= */
+@media (max-width: 960px) {
+  .hero-frame {
+    padding: 2.15rem 1.9rem 2rem;
+  }
+
+  .portals-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .portal-card--span2,
+  .portal-card--span3 {
+    grid-column: span 1;
+  }
+
+  /* 第五張卡片於平板置中跨兩欄，維持平衡 */
+  .portals-grid .portal-card:last-child {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-folio {
+    margin-bottom: 2.2rem;
+  }
+
+  .hero-frame {
+    padding: 1.65rem 1.2rem 1.55rem;
+  }
+
+  .hero-top-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.9rem;
+  }
+
+  .wax-seal {
+    width: 66px;
+    height: 66px;
+  }
+
+  .wax-seal-inner {
+    width: 52px;
+    height: 52px;
+  }
+
+  .wax-seal-year {
+    font-size: 0.7rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .portals-grid {
+    grid-template-columns: 1fr;
+    gap: 1.05rem;
+  }
+
+  .portals-grid .portal-card:last-child {
+    grid-column: span 1;
+  }
+
+  .dossier-sheet {
+    padding: 1.6rem 1.25rem 1.4rem;
+  }
+
+  .dossier-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .dev-stamp {
+    align-self: flex-start;
+  }
+
+  .dossier-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dossier-nav-link {
+    justify-content: center;
+  }
+}
+
+
+/* =========================================
+   歷史總覽：七階段互動時間軸（第五階段 B）
+   ========================================= */
+.timeline-intro {
+  margin: 0 0 1.25rem;
+  color: var(--ink-muted, #5c4b3b);
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+.timeline-tabs {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px dashed rgba(122, 90, 36, 0.45);
+}
+
+.timeline-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  padding: 0.7rem 0.65rem;
+  background-color: rgba(246, 238, 217, 0.7);
+  border: 1px solid rgba(122, 90, 36, 0.45);
+  color: var(--ink-deep, #21160e);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+}
+
+.timeline-tab:hover {
+  background-color: rgba(235, 219, 184, 0.9);
+  border-color: var(--gold-dark, #7a5a24);
+  transform: translateY(-1px);
+}
+
+.timeline-tab.is-active {
+  background-color: var(--vermilion, #8e3329);
+  border-color: var(--vermilion-dark, #5f1f18);
+  color: var(--parchment-light, #f6eed9);
+  box-shadow: 0 3px 8px rgba(33, 22, 14, 0.18);
+}
+
+.timeline-tab-index {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  opacity: 0.75;
+}
+
+.timeline-tab-years {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.timeline-tab-title {
+  font-size: 0.84rem;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.timeline-content {
+  background-color: rgba(250, 244, 228, 0.65);
+  border: 1px solid rgba(122, 90, 36, 0.38);
+  padding: 1.5rem 1.65rem;
+}
+
+.timeline-detail-header {
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(122, 90, 36, 0.3);
+}
+
+.timeline-detail-years {
+  display: inline-block;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  color: var(--vermilion, #8e3329);
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.timeline-detail-title {
+  margin: 0 0 0.25rem;
+  font-size: 1.45rem;
+  color: var(--ink-deep, #21160e);
+}
+
+.timeline-detail-subtitle {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--gold-dark, #7a5a24);
+  font-style: italic;
+}
+
+.timeline-section {
+  margin-bottom: 1.35rem;
+}
+
+.timeline-section:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-section-title {
+  margin: 0 0 0.55rem;
+  font-size: 1rem;
+  color: var(--ink-deep, #21160e);
+  border-left: 3px solid var(--vermilion, #8e3329);
+  padding-left: 0.6rem;
+}
+
+.timeline-summary-text {
+  margin: 0;
+  line-height: 1.75;
+  color: var(--ink-deep, #21160e);
+}
+
+.timeline-dev-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  line-height: 1.7;
+}
+
+.timeline-dev-item + .timeline-dev-item {
+  margin-top: 0.4rem;
+}
+
+.timeline-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+  margin-top: 1.25rem;
+  padding-top: 1.15rem;
+  border-top: 1px dashed rgba(122, 90, 36, 0.35);
+}
+
+.timeline-tag-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.timeline-tag {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.85rem;
+  background-color: rgba(239, 226, 196, 0.85);
+  border: 1px solid rgba(122, 90, 36, 0.4);
+  color: var(--ink-deep, #21160e);
+}
+
+.timeline-loading,
+.timeline-error,
+.timeline-empty-note {
+  margin: 0;
+  color: var(--ink-muted, #5c4b3b);
+}
+
+.timeline-error {
+  color: var(--vermilion, #8e3329);
+  font-weight: 600;
+}
+
+@media (max-width: 980px) {
+  .timeline-tabs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .timeline-meta-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .timeline-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .timeline-content {
+    padding: 1.1rem 1rem;
+  }
+}
+
+
+/* =========================================
+   統一百科閱讀模板（第六階段 B）
+   ========================================= */
+.encyclopedia-index-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px dashed rgba(122, 90, 36, 0.45);
+}
+
+.encyclopedia-index-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  padding: 0.55rem 0.9rem;
+  background-color: rgba(246, 238, 217, 0.8);
+  border: 1px solid rgba(122, 90, 36, 0.5);
+  color: var(--ink-deep, #21160e);
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.encyclopedia-index-btn:hover {
+  background-color: rgba(235, 219, 184, 0.95);
+  border-color: var(--vermilion, #8e3329);
+}
+
+.encyclopedia-index-btn small {
+  font-size: 0.78rem;
+  color: var(--gold-dark, #7a5a24);
+}
+
+.encyclopedia-entry {
+  background-color: rgba(250, 244, 228, 0.68);
+  border: 1px solid rgba(122, 90, 36, 0.38);
+  padding: 1.5rem 1.65rem;
+}
+
+.encyclopedia-entry-header {
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(122, 90, 36, 0.3);
+}
+
+.encyclopedia-type-badge {
+  display: inline-block;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  padding: 0.18rem 0.55rem;
+  background-color: var(--vermilion, #8e3329);
+  color: var(--parchment-light, #f6eed9);
+  margin-bottom: 0.5rem;
+}
+
+.encyclopedia-entry-title {
+  margin: 0 0 0.25rem;
+  font-size: 1.55rem;
+  color: var(--ink-deep, #21160e);
+}
+
+.encyclopedia-entry-en {
+  margin: 0 0 0.35rem;
+  font-size: 0.95rem;
+  color: var(--gold-dark, #7a5a24);
+  font-style: italic;
+}
+
+.encyclopedia-entry-subtitle {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--ink-muted, #5c4b3b);
+}
+
+.encyclopedia-section {
+  margin-bottom: 1.35rem;
+}
+
+.encyclopedia-section:last-child {
+  margin-bottom: 0;
+}
+
+.encyclopedia-section-title {
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
+  color: var(--ink-deep, #21160e);
+  border-left: 3px solid var(--vermilion, #8e3329);
+  padding-left: 0.6rem;
+}
+
+.encyclopedia-basic-list {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem 1.25rem;
+  background-color: rgba(239, 226, 196, 0.45);
+  border: 1px solid rgba(122, 90, 36, 0.28);
+  padding: 0.85rem 1rem;
+}
+
+.encyclopedia-basic-row dt {
+  font-size: 0.8rem;
+  color: var(--gold-dark, #7a5a24);
+  font-weight: 700;
+}
+
+.encyclopedia-basic-row dd {
+  margin: 0.15rem 0 0;
+  color: var(--ink-deep, #21160e);
+}
+
+.encyclopedia-paragraph {
+  margin: 0 0 0.65rem;
+  line-height: 1.75;
+  color: var(--ink-deep, #21160e);
+}
+
+.encyclopedia-related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.encyclopedia-related-subtitle {
+  margin: 0 0 0.45rem;
+  font-size: 0.9rem;
+  color: var(--gold-dark, #7a5a24);
+}
+
+.encyclopedia-tag-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.encyclopedia-related-btn {
+  padding: 0.28rem 0.65rem;
+  font-size: 0.85rem;
+  background-color: rgba(239, 226, 196, 0.85);
+  border: 1px solid rgba(122, 90, 36, 0.45);
+  color: var(--ink-deep, #21160e);
+  cursor: pointer;
+}
+
+.encyclopedia-related-btn:hover {
+  background-color: var(--vermilion, #8e3329);
+  border-color: var(--vermilion-dark, #5f1f18);
+  color: var(--parchment-light, #f6eed9);
+}
+
+.encyclopedia-sources-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  line-height: 1.65;
+}
+
+.encyclopedia-source-link {
+  color: var(--vermilion, #8e3329);
+  text-decoration: underline;
+}
+
+.encyclopedia-loading,
+.encyclopedia-empty-note {
+  margin: 0;
+  color: var(--ink-muted, #5c4b3b);
+}
+
+.encyclopedia-notice,
+.encyclopedia-error {
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--vermilion, #8e3329);
+  background-color: rgba(142, 51, 41, 0.08);
+  color: var(--vermilion-dark, #5f1f18);
+}
+
+@media (max-width: 780px) {
+  .encyclopedia-basic-list,
+  .encyclopedia-related-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .encyclopedia-entry {
+    padding: 1.1rem 1rem;
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "year": 1942,
+    "referenceDate": "1942-06-01",
+    "geometryType": "point",
+    "source": "World Odyssey 人工整理核心國家代表點位（依據 1942 年 6 月歷史狀態）",
+    "isTestData": false,
+    "note": "點位僅代表國家歷史資訊的地理參考位置（首都或戰時政治中心），不代表實際領土或軍事控制範圍。"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [13.4, 52.52] },
+      "properties": {
+        "entityId": "gw-255",
+        "nameZh": "德意志國（納粹德國）",
+        "nameEn": "Germany",
+        "year": 1942,
+        "latitude": 52.52,
+        "longitude": 13.4,
+        "referenceCity": "柏林（Berlin）",
+        "referenceDate": "1942-06-01",
+        "alignment": "axis",
+        "statusKey": "axis",
+        "entityType": "sovereign_state",
+        "summary": "軸心國核心交戰國。1942 年中控制歐陸大片領土（含奧地利、捷克、波蘭、法國北部、低地國、挪威及蘇聯西部佔領區），正於東線與北非作戰。",
+        "sourceDataset": "World Odyssey 人工整理（1942-06-01 核心國家點位）",
+        "sources": ["參考座標：柏林（52.52°N, 13.40°E）", "歷史依據：1942 年第二次世界大戰歐陸戰場與軸心國陣營史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.69, 35.69] },
+      "properties": {
+        "entityId": "gw-740",
+        "nameZh": "大日本帝國",
+        "nameEn": "Japan",
+        "year": 1942,
+        "latitude": 35.69,
+        "longitude": 139.69,
+        "referenceCity": "東京（Tokyo）",
+        "referenceDate": "1942-06-01",
+        "alignment": "axis",
+        "statusKey": "axis",
+        "entityType": "sovereign_state",
+        "summary": "軸心國核心交戰國。1941 年底發動太平洋戰爭後，1942 年 6 月處於擴張極盛期（控制朝鮮、台灣、滿洲、中國大片淪陷區及東南亞多地），同月爆發中途島海戰。",
+        "sourceDataset": "World Odyssey 人工整理（1942-06-01 核心國家點位）",
+        "sources": ["參考座標：東京（35.69°N, 139.69°E）", "歷史依據：1942 年太平洋戰爭與東南亞戰區史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [12.5, 41.9] },
+      "properties": {
+        "entityId": "gw-325",
+        "nameZh": "義大利王國",
+        "nameEn": "Italy",
+        "year": 1942,
+        "latitude": 41.9,
+        "longitude": 12.5,
+        "referenceCity": "羅馬（Rome）",
+        "referenceDate": "1942-06-01",
+        "alignment": "axis",
+        "statusKey": "axis",
+        "entityType": "sovereign_state",
+        "summary": "軸心國核心交戰國。1940 年 6 月參戰，1942 年控制義大利本土、阿爾巴尼亞、利比亞及巴爾幹部分佔領區，並於北非與地中海戰場作戰。",
+        "sourceDataset": "World Odyssey 人工整理（1942-06-01 核心國家點位）",
+        "sources": ["參考座標：羅馬（41.90°N, 12.50°E）", "歷史依據：1942 年義大利王國參戰與北非／地中海戰場史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.13, 51.51] },
+      "properties": {
+        "entityId": "gw-200",
+        "nameZh": "英國（大不列顛及北愛爾蘭聯合王國）",
+        "nameEn": "United Kingdom",
+        "year": 1942,
+        "latitude": 51.51,
+        "longitude": -0.13,
+        "referenceCity": "倫敦（London）",
+        "referenceDate": "1942-06-01",
+        "alignment": "allied",
+        "statusKey": "allied",
+        "entityType": "sovereign_state",
+        "summary": "同盟國核心交戰國。1942 年持續於大西洋、北非與東南亞／緬甸戰線作戰，並作為多國流亡政府（如波蘭、南斯拉夫、自由法國）的駐地。",
+        "sourceDataset": "World Odyssey 人工整理（1942-06-01 核心國家點位）",
+        "sources": ["參考座標：倫敦（51.51°N, 0.13°W）", "歷史依據：1942 年英國與大英國協作戰史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.35, 48.86] },
+      "properties": {
+        "entityId": "gw-220",
+        "nameZh": "法國（淪陷區／維琪法國／自由法國）",
+        "nameEn": "France (Occupied / Vichy / Free France)",
+        "year": 1942,
+        "latitude": 48.86,
+        "longitude": 2.35,
+        "referenceCity": "巴黎（Paris，法理首都；戰時政權分裂）",
+        "referenceDate": "1942-06-01",
+        "alignment": "other",
+        "statusKey": "occupied",
+        "entityType": "other_entity",
+        "summary": "政權分裂與部分佔領狀態：1940 年停戰後，法國北部與大西洋岸由德國軍事佔領；南部為與軸心國合作的「維琪法國」；海外則有戴高樂領導的「自由法國」持續與同盟國並肩作戰。",
+        "sourceDataset": "World Odyssey 人工整理（1942-06-01 核心國家點位）",
+        "sources": ["參考座標：巴黎（48.86°N, 2.35°E）", "歷史依據：1942 年法國佔領區、維琪法國與自由法國並存之史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [37.62, 55.75] },
+      "properties": {
+        "entityId": "gw-365",
+        "nameZh": "蘇聯（蘇維埃社會主義共和國聯盟）",
+        "nameEn": "Soviet Union",
+        "year": 1942,
+        "latitude": 55.75,
+        "longitude": 37.62,
+        "referenceCity": "莫斯科（Moscow）",
+        "referenceDate": "1942-06-01",
+        "alignment": "allied",
+        "statusKey": "allied",
+        "entityType": "sovereign_state",
+        "summary": "同盟國核心交戰國。1941 年 6 月德蘇戰爭爆發後，1942 年西部大片領土（含波羅的海三國、白俄羅斯、烏克蘭等）處於德軍佔領下，蘇聯正全力進行東線抗戰。",
+        "sourceDataset": "World Odyssey 人工整理（1942-06-01 核心國家點位）",
+        "sources": ["參考座標：莫斯科（55.75°N, 37.62°E）", "歷史依據：1942 年德蘇戰爭東線戰場史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-77.04, 38.9] },
+      "properties": {
+        "entityId": "gw-2",
+        "nameZh": "美利堅合眾國",
+        "nameEn": "United States of America",
+        "year": 1942,
+        "latitude": 38.9,
+        "longitude": -77.04,
+        "referenceCity": "華盛頓哥倫比亞特區（Washington, D.C.）",
+        "referenceDate": "1942-06-01",
+        "alignment": "allied",
+        "statusKey": "allied",
+        "entityType": "sovereign_state",
+        "summary": "同盟國核心交戰國。1941 年 12 月珍珠港事件後正式參戰，1942 年 6 月於太平洋戰場進行中途島海戰，並同步支援歐洲與大西洋戰線。",
+        "sourceDataset": "World Odyssey 人工整理（1942-06-01 核心國家點位）",
+        "sources": ["參考座標：華盛頓哥倫比亞特區（38.90°N, 77.04°W）", "歷史依據：1942 年美國全面參與二戰史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [106.55, 29.56] },
+      "properties": {
+        "entityId": "gw-710",
+        "nameZh": "中華民國",
+        "nameEn": "Republic of China",
+        "year": 1942,
+        "latitude": 29.56,
+        "longitude": 106.55,
+        "referenceCity": "重慶（Chongqing，戰時陪都）",
+        "referenceDate": "1942-06-01",
+        "alignment": "allied",
+        "statusKey": "allied",
+        "entityType": "sovereign_state",
+        "summary": "同盟國核心交戰國。1941 年 12 月正式對日、德、義宣戰；1942 年東北、華北、華東及沿海大片地區處於日軍佔領或傀儡政權控制下，國民政府以重慶為戰時陪都持續抗戰並參與緬甸戰役。",
+        "sourceDataset": "World Odyssey 人工整理（1942-06-01 核心國家點位）",
+        "sources": ["參考座標：重慶（29.56°N, 106.55°E）", "歷史依據：1942 年中華民國抗日戰爭與同盟國戰區史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [21.01, 52.23] },
+      "properties": {
+        "entityId": "gw-290",
+        "nameZh": "波蘭（本土遭佔領／倫敦流亡政府）",
+        "nameEn": "Poland (Occupied / Government-in-Exile)",
+        "year": 1942,
+        "latitude": 52.23,
+        "longitude": 21.01,
+        "referenceCity": "華沙（Warsaw，本土首都；流亡政府設於倫敦）",
+        "referenceDate": "1942-06-01",
+        "alignment": "allied",
+        "statusKey": "occupied",
+        "entityType": "occupied_zone",
+        "summary": "本土遭軍事佔領，流亡政府屬同盟國：1939 年遭德蘇瓜分，1941 年德蘇開戰後全境處於德國佔領與波蘭總督府控制下；設於倫敦的波蘭流亡政府及地下抵抗組織仍持續對軸心國作戰。",
+        "sourceDataset": "World Odyssey 人工整理（1942-06-01 核心國家點位）",
+        "sources": ["參考座標：華沙（52.23°N, 21.01°E）", "歷史依據：1942 年波蘭佔領區與倫敦流亡政府史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [24.94, 60.17] },
+      "properties": {
+        "entityId": "gw-375",
+        "nameZh": "芬蘭共和國",
+        "nameEn": "Finland",
+        "year": 1942,
+        "latitude": 60.17,
+        "longitude": 24.94,
+        "referenceCity": "赫爾辛基（Helsinki）",
+        "referenceDate": "1942-06-01",
+        "alignment": "other",
+        "statusKey": "other",
+        "entityType": "sovereign_state",
+        "summary": "與德國協同作戰國（非正式三國同盟成員）：1941–1944 年進行「繼續戰爭」對蘇聯作戰以收復失土，與德國在北歐戰線協同作戰，但維持獨立民主政體且未簽署《三國同盟條約》。",
+        "sourceDataset": "World Odyssey 人工整理（1942-06-01 核心國家點位）",
+        "sources": ["參考座標：赫爾辛基（60.17°N, 24.94°E）", "歷史依據：1942 年芬蘭繼續戰爭（co-belligerent）史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [20.46, 44.82] },
+      "properties": {
+        "entityId": "gw-345",
+        "nameZh": "南斯拉夫（遭軸心國瓜分／抵抗運動）",
+        "nameEn": "Yugoslavia (Partitioned / Resistance)",
+        "year": 1942,
+        "latitude": 44.82,
+        "longitude": 20.46,
+        "referenceCity": "貝爾格勒（Belgrade）",
+        "referenceDate": "1942-06-01",
+        "alignment": "allied",
+        "statusKey": "occupied",
+        "entityType": "occupied_zone",
+        "summary": "遭軸心國瓜分佔領：1941 年 4 月遭德、義、匈、保入侵並瓜分（部分併入軸心國、另立克羅埃西亞獨立國傀儡政權），倫敦設有南斯拉夫流亡政府，境內則有強大的反法西斯游擊隊抵抗運動。",
+        "sourceDataset": "World Odyssey 人工整理（1942-06-01 核心國家點位）",
+        "sources": ["參考座標：貝爾格勒（44.82°N, 20.46°E）", "歷史依據：1942 年南斯拉夫遭瓜分與游擊隊抵抗史實"]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-75.7, 45.42] },
+      "properties": {
+        "entityId": "gw-20",
+        "nameZh": "加拿大自治領",
+        "nameEn": "Dominion of Canada",
+        "year": 1942,
+        "latitude": 45.42,
+        "longitude": -75.7,
+        "referenceCity": "渥太華（Ottawa）",
+        "referenceDate": "1942-06-01",
+        "alignment": "allied",
+        "statusKey": "allied",
+        "entityType": "sovereign_state",
+        "summary": "同盟國核心交戰國。1939 年 9 月 10 日獨立對德宣戰，1942 年作為大英國協核心成員積極參與大西洋護航、歐洲戰場與軍工補給。",
+        "sourceDataset": "World Odyssey 人工整理（1942-06-01 核心國家點位）",
+        "sources": ["參考座標：渥太華（45.42°N, 75.70°W）", "歷史依據：1942 年加拿大參與同盟國作戰史實"]
+      }
+    }
+  ]
+}

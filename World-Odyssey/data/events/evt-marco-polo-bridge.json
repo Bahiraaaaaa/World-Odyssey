@@ -1,0 +1,98 @@
+﻿{
+    "id":  "evt-marco-polo-bridge",
+    "type":  "event",
+    "nameZh":  "七七事變（盧溝橋事變）",
+    "nameEn":  "Marco Polo Bridge Incident",
+    "subtitle":  "華北軍事衝突逐步擴大，揭開第二次中日全面戰爭的序幕",
+    "basicInfo":  {
+                      "date":  "1937-07-07",
+                      "periodId":  "period-1937-1939",
+                      "periodLabel":  "1937–1939｜全面戰爭的前夕",
+                      "fields":  [
+                                     {
+                                         "label":  "事件分類",
+                                         "value":  "戰爭起源"
+                                     },
+                                     {
+                                         "label":  "發生地點",
+                                         "value":  "中華民國北平市宛平縣盧溝橋"
+                                     },
+                                     {
+                                         "label":  "主要參與方",
+                                         "value":  "中華民國國民革命軍第29軍、日本中國駐屯軍"
+                                     }
+                                 ]
+                  },
+    "sections":  [
+                     {
+                         "key":  "background",
+                         "title":  "歷史背景",
+                         "paragraphs":  [
+                                            "1931 年九一八事變後，日本並未止步於東北，而是持續透過《塘沽協定》、《何梅協定》等軍事與外交壓力向華北滲透，企圖將華北五省「特殊化」。至 1937 年夏，日軍駐屯部隊已包圍北平（今北京）東、北、南三面，僅剩西南方的盧溝橋與宛平城仍由中國第 29 軍駐守。",
+                                            "在中國國內，自 1936 年西安事變後，國共兩黨逐步走向合作抗日，社會輿論要求停止退讓、武裝抵抗的聲浪高漲，蔣中正領導的國民政府亦意識到已無退讓空間。"
+                                        ]
+                     },
+                     {
+                         "key":  "course",
+                         "title":  "事件經過",
+                         "paragraphs":  [
+                                            "1937 年 7 月 7 日夜，日軍在盧溝橋附近進行夜間實彈演習時，聲稱一名士兵失蹤，要求進入中國駐軍防守的宛平縣城搜查。中國守軍拒絕後，雙方於 7 月 8 日凌晨爆發交火。",
+                                            "衝突初期，中日雙方地方代表曾進行多次停火與局部談判，甚至一度達成初步撤軍協議；然而，日本近衛文麿內閣隨即決定向華北增兵，中國政府亦調動中央軍北上並於 7 月 17 日發表「盧山談話」表明抗戰決心。7 月底日軍攻佔北平、天津，8 月淞滬會戰爆發，局部衝突正式演變為全面戰爭。"
+                                        ]
+                     },
+                     {
+                         "key":  "impact",
+                         "title":  "結果與影響",
+                         "paragraphs":  [
+                                            "七七事變直接引發了長達八年的第二次中日全面戰爭，中國採取「以空間換取時間」的持久消耗戰略，將大量日軍主力牽制於中國戰場。",
+                                            "隨著 1941 年太平洋戰爭爆發，中國戰場與歐美同盟國戰場正式合流，成為第二次世界大戰亞洲太平洋戰區的重要組成部分。"
+                                        ]
+                     },
+                     {
+                         "key":  "internationalRelations",
+                         "title":  "國際關係分析",
+                         "paragraphs":  [
+                                            "在外交層面，日本原預期能透過局部軍事壓力迫使中國屈服，卻誤判了中國民族主義與國民政府的抵抗意志，反而陷入無法自拔的長期戰。",
+                                            "歐美列強在 1937 年仍深陷歐洲危機與孤立主義，僅能提供有限的外交聲援與物資支持（如蘇聯早期對華援助與美國後期的租借法案），直到日本南進威脅英美在亞太的核心利益後，國際反日統一戰線才真正成形。"
+                                        ]
+                     }
+                 ],
+    "related":  {
+                    "events":  [
+                                   {
+                                       "id":  "evt-mukden-incident",
+                                       "nameZh":  "九一八事變"
+                                   }
+                               ],
+                    "countries":  [
+                                      {
+                                          "id":  "country-roc",
+                                          "nameZh":  "中華民國"
+                                      },
+                                      {
+                                          "id":  "country-japan",
+                                          "nameZh":  "日本（大日本帝國）"
+                                      }
+                                  ],
+                    "people":  [
+                                   {
+                                       "id":  "ppl-chiang-kai-shek",
+                                       "nameZh":  "蔣中正"
+                                   }
+                               ]
+                },
+    "sources":  [
+                    {
+                        "title":  "JACAR Online Exhibition: The Marco Polo Bridge Incident",
+                        "authorOrOrg":  "Japan Center for Asian Historical Records (JACAR)",
+                        "year":  null,
+                        "url":  "https://www.jacar.go.jp/english/exhibition/showa100/01_01.html"
+                    },
+                    {
+                        "title":  "Foreign Relations of the United States, 1937, Volume III, The Far East, Document 484",
+                        "authorOrOrg":  "Office of the Historian, U.S. Department of State",
+                        "year":  null,
+                        "url":  "https://history.state.gov/historicaldocuments/frus1937v03/d484"
+                    }
+                ]
+}

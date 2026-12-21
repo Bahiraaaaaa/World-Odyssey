@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.2",
+  "description": "地圖年份與代表性歷史基準日索引（第四階段 B 精簡版）。僅保留 1939（CShapes 2.0 多邊形疆界）、1942 與 1945（核心國家代表點位）三個代表年份。",
+  "defaultYear": 1939,
+  "periodYears": {
+    "period-1939-1941": [1939],
+    "period-1942-1943": [1942],
+    "period-1943-1945": [1945]
+  },
+  "years": [
+    {
+      "year": 1939,
+      "periodId": "period-1939-1941",
+      "labelZh": "1939 年",
+      "note": "歐戰爆發當日（1939-09-01）之歷史疆界多邊形，取自 ETH Zurich CShapes 2.0（CC BY-NC-SA 4.0），並已針對核心國家與關鍵地區補充歷史狀態與註記。",
+      "dataStatus": "historical",
+      "geometryType": "polygon",
+      "isTestData": false,
+      "referenceDate": "1939-09-01",
+      "boundaryFile": "./data/maps/boundaries/1939.geojson"
+    },
+    {
+      "year": 1942,
+      "periodId": "period-1942-1943",
+      "labelZh": "1942 年",
+      "note": "全球戰爭轉折期（1942-06-01）之 12 個核心國家代表點位圖層。點位僅代表國家歷史資訊之地理參考位置，不代表實際領土或軍事控制範圍。",
+      "dataStatus": "historical",
+      "geometryType": "point",
+      "isTestData": false,
+      "referenceDate": "1942-06-01",
+      "boundaryFile": "./data/maps/boundaries/1942.geojson"
+    },
+    {
+      "year": 1945,
+      "periodId": "period-1943-1945",
+      "labelZh": "1945 年",
+      "note": "二戰結束日（1945-09-02）之 12 個核心國家代表點位圖層。點位僅代表國家歷史資訊之地理參考位置，不代表實際領土或軍事控制範圍。",
+      "dataStatus": "historical",
+      "geometryType": "point",
+      "isTestData": false,
+      "referenceDate": "1945-09-02",
+      "boundaryFile": "./data/maps/boundaries/1945.geojson"
+    }
+  ]
+}

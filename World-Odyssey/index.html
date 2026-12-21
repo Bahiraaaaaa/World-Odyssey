@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="World Odyssey｜第二次世界大戰：世界秩序的崩解與重塑（1931–1949）互動式歷史學習網站">
+  <title>World Odyssey｜第二次世界大戰：世界秩序的崩解與重塑</title>
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  >
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/map.css">
+  <link rel="stylesheet" href="./css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <!-- 共用頂部導覽列（由 js/navigation.js 控制互動與狀態） -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" data-route="home" aria-label="返回 World Odyssey 首頁">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="15.5" stroke="currentColor" stroke-width="1.4"/>
+            <circle cx="18" cy="18" r="12" stroke="currentColor" stroke-width="0.7" stroke-dasharray="2 2"/>
+            <path d="M18 4.5L21 15L31.5 18L21 21L18 31.5L15 21L4.5 18L15 15L18 4.5Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M18 4.5L21 15L18 18L15 15L18 4.5Z" fill="currentColor" opacity="0.65"/>
+            <circle cx="18" cy="18" r="2.2" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">World Odyssey</span>
+          <span class="brand-span">1931–1949</span>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="開啟或關閉導覽選單"
+      >
+        <span class="nav-toggle-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+        <span class="nav-toggle-label">目錄</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="主要網站導覽">
+        <ul class="nav-list" id="nav-list">
+          <li><a class="nav-link" href="#home" data-route="home">首頁</a></li>
+          <li><a class="nav-link" href="#overview" data-route="overview">歷史總覽</a></li>
+          <li><a class="nav-link" href="#map" data-route="map">歷史地圖</a></li>
+          <li><a class="nav-link" href="#events" data-route="events">歷史事件</a></li>
+          <li><a class="nav-link" href="#countries" data-route="countries">國家檔案</a></li>
+          <li><a class="nav-link" href="#people" data-route="people">人物檔案</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-search" id="site-search" role="search">
+        <label class="sr-only" for="site-search-input">搜尋歷史事件、國家或人物</label>
+        <input
+          id="site-search-input"
+          class="site-search-input"
+          type="search"
+          placeholder="搜尋事件、國家、人物（中／英）"
+          autocomplete="off"
+          aria-expanded="false"
+          aria-controls="site-search-results"
+        />
+        <div
+          id="site-search-results"
+          class="site-search-results"
+          role="region"
+          aria-label="搜尋結果"
+          hidden
+        ></div>
+      </div>
+    </div>
+
+    <!-- 目前位置列（內頁顯示，首頁隱藏） -->
+    <div class="location-bar" id="location-bar" hidden>
+      <div class="location-inner">
+        <nav class="breadcrumb" aria-label="目前位置">
+          <a class="breadcrumb-home" href="#home" data-route="home">首頁</a>
+          <span class="breadcrumb-sep" aria-hidden="true">／</span>
+          <span class="breadcrumb-current" id="breadcrumb-current" aria-current="page"></span>
+        </nav>
+        <a class="back-home-link" href="#home" data-route="home">← 返回首頁</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+
+  <!-- 主要內容區 -->
+  <main id="main-content" class="site-main" data-stage="phase-2" tabindex="-1">
+    <!-- 首頁視圖 -->
+    <section id="view-home" class="page-view is-active" data-view="home" aria-labelledby="home-title">
+      <!-- 主視覺：古書扉頁與古地圖裝飾 -->
+      <div class="hero-folio">
+        <div class="hero-atlas-bg" aria-hidden="true">
+          <svg viewBox="0 0 960 460" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+            <!-- 經緯度虛線網格 -->
+            <g stroke="currentColor" stroke-width="0.6" opacity="0.22">
+              <line x1="0" y1="92" x2="960" y2="92"/>
+              <line x1="0" y1="184" x2="960" y2="184"/>
+              <line x1="0" y1="276" x2="960" y2="276"/>
+              <line x1="0" y1="368" x2="960" y2="368"/>
+              <line x1="160" y1="0" x2="160" y2="460"/>
+              <line x1="320" y1="0" x2="320" y2="460"/>
+              <line x1="480" y1="0" x2="480" y2="460"/>
+              <line x1="640" y1="0" x2="640" y2="460"/>
+              <line x1="800" y1="0" x2="800" y2="460"/>
+            </g>
+            <!-- 羅盤玫瑰與航線輻射 -->
+            <g transform="translate(820, 230)" stroke="currentColor" fill="none" opacity="0.24">
+              <circle r="150" stroke-width="1"/>
+              <circle r="138" stroke-width="0.6" stroke-dasharray="3 4"/>
+              <circle r="92" stroke-width="0.8"/>
+              <line x1="-190" y1="0" x2="190" y2="0" stroke-width="0.6"/>
+              <line x1="0" y1="-190" x2="0" y2="190" stroke-width="0.6"/>
+              <line x1="-134" y1="-134" x2="134" y2="134" stroke-width="0.5"/>
+              <line x1="134" y1="-134" x2="-134" y2="134" stroke-width="0.5"/>
+              <path d="M0,-128 L18,-18 L128,0 L18,18 L0,128 L-18,18 L-128,0 L-18,-18 Z" stroke-width="1.1"/>
+              <path d="M0,-92 L12,-12 L92,0 L12,12 L0,92 L-12,12 L-92,0 L-12,-12 Z" fill="currentColor" opacity="0.18"/>
+            </g>
+            <!-- 左側航路裝飾弧線 -->
+            <g stroke="currentColor" fill="none" stroke-dasharray="5 6" opacity="0.2">
+              <path d="M-20,390 C120,260 220,310 380,150" stroke-width="1"/>
+              <path d="M40,60 C210,140 280,100 470,220" stroke-width="0.8"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="hero-frame">
+          <span class="corner-ornament corner-tl" aria-hidden="true"></span>
+          <span class="corner-ornament corner-tr" aria-hidden="true"></span>
+          <span class="corner-ornament corner-bl" aria-hidden="true"></span>
+          <span class="corner-ornament corner-br" aria-hidden="true"></span>
+
+          <div class="hero-top-meta">
+            <span class="archival-label">HISTORICAL ARCHIVE · 互動式歷史檔案館</span>
+            <span class="wax-seal" aria-label="歷史範圍 1931 至 1949 年">
+              <span class="wax-seal-inner">
+                <span class="wax-seal-top">ERA</span>
+                <span class="wax-seal-year">1931</span>
+                <span class="wax-seal-dash">—</span>
+                <span class="wax-seal-year">1949</span>
+              </span>
+            </span>
+          </div>
+
+          <h1 id="home-title" class="hero-title">World Odyssey</h1>
+          <p class="hero-subtitle">第二次世界大戰：世界秩序的崩解與重塑</p>
+
+          <div class="hero-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <span class="divider-diamond">◆</span>
+            <span class="divider-line"></span>
+          </div>
+
+          <p class="hero-intro">
+            翻開跨越 1931 年至 1949 年的歷史卷宗。本網站以第二次世界大戰及戰後國際秩序為核心，
+            透過階段脈絡、古地圖視角、關鍵事件與國家及人物檔案，重返二十世紀最劇烈的世界變局。
+          </p>
+
+          <div class="hero-actions">
+            <a class="cta-scroll" href="#portals-section" id="explore-portals-link">
+              <span>展開五大檔案室</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <span class="hero-range-note">檔案紀年：1931–1949 · 共分七個歷史階段</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 五大功能入口 -->
+      <section id="portals-section" class="portals-section" aria-labelledby="portals-heading">
+        <div class="section-heading">
+          <span class="section-eyebrow">ARCHIVE INDEX</span>
+          <h2 id="portals-heading" class="section-title">五大檔案入口</h2>
+          <p class="section-desc">選擇欲查閱的歷史主題卷宗（各內頁目前皆為開發中框架）。</p>
+        </div>
+
+        <div class="portals-grid">
+          <!-- A. 歷史總覽 -->
+          <a class="portal-card portal-card--span2" href="#overview" data-route="overview">
+            <div class="portal-card-top">
+              <span class="folio-code">FOLIO I</span>
+              <span class="stamp-mini">開發中</span>
+            </div>
+            <div class="portal-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 11C13 9 19 9 24 12C29 9 35 9 40 11V37C35 35 29 35 24 38C19 35 13 35 8 37V11Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <line x1="24" y1="12" x2="24" y2="38" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="12.5" y1="18" x2="20" y2="18.8" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="12.5" y1="23" x2="20" y2="23.8" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="12.5" y1="28" x2="18.5" y2="28.6" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="28" y1="18.8" x2="35.5" y2="18" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="28" y1="23.8" x2="35.5" y2="23" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="29.5" y1="28.6" x2="35.5" y2="28" stroke="currentColor" stroke-width="1.2"/>
+              </svg>
+            </div>
+            <h3 class="portal-title-zh">歷史總覽</h3>
+            <p class="portal-title-en">Historical Overview</p>
+            <p class="portal-desc">從 1931 年戰爭前奏到 1949 年戰後秩序重組，掌握七大歷史階段的整體脈絡。</p>
+            <span class="portal-enter">開啟卷宗框架 <span aria-hidden="true">→</span></span>
+          </a>
+
+          <!-- B. 歷史地圖 -->
+          <a class="portal-card portal-card--span2" href="#map" data-route="map">
+            <div class="portal-card-top">
+              <span class="folio-code">FOLIO II</span>
+              <span class="stamp-mini">開發中</span>
+            </div>
+            <div class="portal-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="24" cy="24" r="12.5" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2 2"/>
+                <path d="M24 10L27.5 20.5L38 24L27.5 27.5L24 38L20.5 27.5L10 24L20.5 20.5L24 10Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+                <path d="M24 10L27.5 20.5L24 24L20.5 20.5L24 10Z" fill="currentColor" opacity="0.55"/>
+                <circle cx="24" cy="24" r="2.2" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="portal-title-zh">歷史地圖</h3>
+            <p class="portal-title-en">Historical Map</p>
+            <p class="portal-desc">預計透過互動式地圖與 GeoJSON 圖層，觀察戰線推移與疆界演變。</p>
+            <span class="portal-enter">開啟卷宗框架 <span aria-hidden="true">→</span></span>
+          </a>
+
+          <!-- C. 歷史事件 -->
+          <a class="portal-card portal-card--span2" href="#events" data-route="events">
+            <div class="portal-card-top">
+              <span class="folio-code">FOLIO III</span>
+              <span class="stamp-mini">開發中</span>
+            </div>
+            <div class="portal-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 9H33M15 39H33" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M17 9C17 17.5 24 19.5 24 24C24 28.5 17 30.5 17 39H31C31 30.5 24 28.5 24 24C24 19.5 31 17.5 31 9H17Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                <path d="M20 35H28C27.2 31.8 24.8 30.2 24 28.5C23.2 30.2 20.8 31.8 20 35Z" fill="currentColor" opacity="0.45"/>
+                <circle cx="24" cy="20" r="1.2" fill="currentColor" opacity="0.7"/>
+              </svg>
+            </div>
+            <h3 class="portal-title-zh">歷史事件</h3>
+            <p class="portal-title-en">Historical Events</p>
+            <p class="portal-desc">依年代與主題整理關鍵戰役、條約與轉折事件，檢視其因果與影響。</p>
+            <span class="portal-enter">開啟卷宗框架 <span aria-hidden="true">→</span></span>
+          </a>
+
+          <!-- D. 國家檔案 -->
+          <a class="portal-card portal-card--span3" href="#countries" data-route="countries">
+            <div class="portal-card-top">
+              <span class="folio-code">FOLIO IV</span>
+              <span class="stamp-mini">開發中</span>
+            </div>
+            <div class="portal-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 15H19L22.5 19H40V37H8V15Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <line x1="8" y1="22.5" x2="40" y2="22.5" stroke="currentColor" stroke-width="1.2" opacity="0.65"/>
+                <rect x="20" y="27" width="8" height="5" stroke="currentColor" stroke-width="1.3"/>
+                <path d="M13 15V12H24L26 15" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="portal-title-zh">國家檔案</h3>
+            <p class="portal-title-en">Country Archives</p>
+            <p class="portal-desc">收錄主要參戰與關鍵國家的政治局勢、陣營變動與戰後定位紀錄。</p>
+            <span class="portal-enter">開啟卷宗框架 <span aria-hidden="true">→</span></span>
+          </a>
+
+          <!-- E. 人物檔案 -->
+          <a class="portal-card portal-card--span3" href="#people" data-route="people">
+            <div class="portal-card-top">
+              <span class="folio-code">FOLIO V</span>
+              <span class="stamp-mini">開發中</span>
+            </div>
+            <div class="portal-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="11" y="9" width="26" height="30" stroke="currentColor" stroke-width="1.8"/>
+                <rect x="14.5" y="12.5" width="19" height="23" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2 2"/>
+                <circle cx="24" cy="20.5" r="4.5" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M17.5 32.5C18.5 28 21 26.5 24 26.5C27 26.5 29.5 28 30.5 32.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="portal-title-zh">人物檔案</h3>
+            <p class="portal-title-en">Historical Figures</p>
+            <p class="portal-desc">彙整時代決策者、軍事指揮官與外交人物的生平脈絡及歷史角色。</p>
+            <span class="portal-enter">開啟卷宗框架 <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </section>
+    </section>
+
+    <!-- 內頁框架 A：歷史總覽 -->
+    <section id="view-overview" class="page-view" data-view="overview" hidden aria-labelledby="overview-title">
+      <article class="dossier-sheet">
+        <span class="corner-ornament corner-tl" aria-hidden="true"></span>
+        <span class="corner-ornament corner-tr" aria-hidden="true"></span>
+        <span class="corner-ornament corner-bl" aria-hidden="true"></span>
+        <span class="corner-ornament corner-br" aria-hidden="true"></span>
+
+        <div class="dossier-header">
+          <div class="dossier-meta">
+            <span class="folio-code">FOLIO I · ARCHIVE DOSSIER</span>
+            <h1 id="overview-title" class="dossier-title">歷史總覽</h1>
+            <p class="dossier-subtitle">Historical Overview · 1931–1949</p>
+          </div>
+        </div>
+
+        <div class="dossier-rule" aria-hidden="true"></div>
+
+        <div class="dossier-body">
+          <p class="timeline-intro">
+            點擊下方七個歷史階段，檢視 1931–1949 年間的歷史概述、重要發展、代表性事件與關鍵國家及人物。
+          </p>
+
+          <div
+            id="timeline-tabs"
+            class="timeline-tabs"
+            role="tablist"
+            aria-label="1931–1949 七個歷史階段時間軸"
+          ></div>
+
+          <div
+            id="timeline-content"
+            class="timeline-content"
+            role="tabpanel"
+            aria-live="polite"
+          >
+            <p class="timeline-loading">正在載入七階段歷史時間軸資料⋯</p>
+          </div>
+        </div>
+
+        <footer class="dossier-footer">
+          <a class="dossier-nav-link" href="#home" data-route="home">← 返回首頁</a>
+          <a class="dossier-nav-link" href="#map" data-route="map">下一卷：歷史地圖 →</a>
+        </footer>
+      </article>
+    </section>
+
+    <!-- 內頁框架 B：歷史地圖（第三階段 A：Leaflet 歷史地圖系統） -->
+    <section id="view-map" class="page-view" data-view="map" hidden aria-labelledby="map-title">
+      <article class="map-sheet">
+        <span class="corner-ornament corner-tl" aria-hidden="true"></span>
+        <span class="corner-ornament corner-tr" aria-hidden="true"></span>
+        <span class="corner-ornament corner-bl" aria-hidden="true"></span>
+        <span class="corner-ornament corner-br" aria-hidden="true"></span>
+
+        <div class="map-sheet-header">
+          <div class="dossier-meta">
+            <span class="folio-code">FOLIO II · CARTOGRAPHY ROOM</span>
+            <h1 id="map-title" class="dossier-title">歷史地圖</h1>
+            <p class="dossier-subtitle">Historical Map（1931–1949）</p>
+          </div>
+          <div class="map-stage-stamp" aria-label="狀態：疆界建置中">
+            <span>疆界建置中</span>
+            <small>PHASE 3A · MAP CORE</small>
+          </div>
+        </div>
+
+        <!-- 歷史階段與代表性年份控制區 -->
+        <div class="map-controls" aria-label="歷史階段與年份選擇">
+          <div class="map-control-group">
+            <div class="map-control-label">
+              <span>歷史階段（資料來源：timeline.json）</span>
+              <span class="map-control-hint">共七個階段</span>
+            </div>
+            <div class="period-controls" id="map-period-controls" role="group" aria-label="選擇歷史階段">
+              <!-- 由 js/map.js 動態渲染 -->
+            </div>
+          </div>
+
+          <div class="map-control-group">
+            <div class="map-control-label">
+              <span>代表性年份</span>
+              <span class="map-control-hint">紅點標記為已建置歷史疆界</span>
+            </div>
+            <div class="year-controls" id="map-year-controls" role="group" aria-label="選擇代表性年份">
+              <!-- 由 js/map.js 動態渲染 -->
+            </div>
+          </div>
+        </div>
+
+        <!-- 目前選定階段與年份摘要 -->
+        <div class="map-readout" aria-live="polite">
+          <div>
+            <p class="map-readout-title" id="map-period-title">載入歷史階段中⋯</p>
+            <p class="map-readout-summary" id="map-period-summary"></p>
+          </div>
+          <span class="map-year-badge" id="map-year-badge">—</span>
+        </div>
+
+        <!-- 資料狀態與錯誤提示 -->
+        <div class="map-status-banner" id="map-status-banner" role="status" aria-live="polite" hidden></div>
+
+        <!-- 地圖與右側資訊欄 -->
+        <div class="map-workspace">
+          <div class="map-frame">
+            <div id="historical-map" class="historical-map-canvas" aria-label="1931 至 1949 年互動式歷史世界地圖"></div>
+            <div id="map-overlay-banner" class="map-overlay-banner" role="status" hidden></div>
+            <p id="map-tile-notice" class="map-tile-notice" hidden></p>
+          </div>
+
+          <aside class="map-sidebar" aria-label="政治實體資訊與圖例">
+            <section class="map-panel" aria-labelledby="entity-panel-heading">
+              <h2 id="entity-panel-heading" class="map-panel-title">政治實體資訊</h2>
+              <div id="map-entity-panel">
+                <p class="entity-placeholder">請於地圖上點擊政治實體以檢視詳細資料。</p>
+              </div>
+            </section>
+
+            <section class="map-panel" aria-labelledby="legend-panel-heading">
+              <h2 id="legend-panel-heading" class="map-panel-title">政治狀態圖例</h2>
+              <ul class="legend-list" id="map-legend-list">
+                <!-- 由 js/map.js 動態渲染 -->
+              </ul>
+              <p class="legend-note">
+                說明：政治陣營／狀態與政治實體類型（如主權國家、殖民地、軍事佔領區）於資料結構中分開紀錄，不可僅依顏色推斷主權地位。
+              </p>
+            </section>
+          </aside>
+        </div>
+
+        <p class="map-attribution-note">
+          地圖引擎：Leaflet 1.9.4（BSD 2-Clause）｜底圖：Esri <em>World_Physical_Map</em>（Natural Earth 物理地形，無現代政治國界）｜1939 年歷史疆界：ETH Zurich <strong>CShapes 2.0</strong>（基準日：1939-09-01，授權：CC BY-NC-SA 4.0，限非商業使用並採相同方式分享）。詳見 <code>data/maps/DATA_SOURCES.md</code>。
+        </p>
+
+        <footer class="map-sheet-footer">
+          <a class="dossier-nav-link" href="#overview" data-route="overview">← 上一卷：歷史總覽</a>
+          <a class="dossier-nav-link" href="#events" data-route="events">下一卷：歷史事件 →</a>
+        </footer>
+      </article>
+    </section>
+
+    <!-- 內頁框架 C：歷史事件 -->
+    <section id="view-events" class="page-view" data-view="events" hidden aria-labelledby="events-title">
+      <article class="dossier-sheet">
+        <span class="corner-ornament corner-tl" aria-hidden="true"></span>
+        <span class="corner-ornament corner-tr" aria-hidden="true"></span>
+        <span class="corner-ornament corner-bl" aria-hidden="true"></span>
+        <span class="corner-ornament corner-br" aria-hidden="true"></span>
+
+        <div class="dossier-header">
+          <div class="dossier-meta">
+            <span class="folio-code">FOLIO III · CHRONICLE LEDGER</span>
+            <h1 id="events-title" class="dossier-title">歷史事件</h1>
+            <p class="dossier-subtitle">Historical Events</p>
+          </div>
+        </div>
+
+        <div class="dossier-rule" aria-hidden="true"></div>
+
+        <div class="dossier-body">
+          <div id="encyclopedia-list-events" class="encyclopedia-index-list" aria-label="歷史事件索引"></div>
+          <div id="encyclopedia-detail-events" class="encyclopedia-detail-container" aria-live="polite"></div>
+        </div>
+
+        <footer class="dossier-footer">
+          <a class="dossier-nav-link" href="#map" data-route="map">← 上一卷：歷史地圖</a>
+          <a class="dossier-nav-link" href="#countries" data-route="countries">下一卷：國家檔案 →</a>
+        </footer>
+      </article>
+    </section>
+
+    <!-- 內頁框架 D：國家檔案 -->
+    <section id="view-countries" class="page-view" data-view="countries" hidden aria-labelledby="countries-title">
+      <article class="dossier-sheet">
+        <span class="corner-ornament corner-tl" aria-hidden="true"></span>
+        <span class="corner-ornament corner-tr" aria-hidden="true"></span>
+        <span class="corner-ornament corner-bl" aria-hidden="true"></span>
+        <span class="corner-ornament corner-br" aria-hidden="true"></span>
+
+        <div class="dossier-header">
+          <div class="dossier-meta">
+            <span class="folio-code">FOLIO IV · NATIONAL DOSSIERS</span>
+            <h1 id="countries-title" class="dossier-title">國家檔案</h1>
+            <p class="dossier-subtitle">Country Archives</p>
+          </div>
+        </div>
+
+        <div class="dossier-rule" aria-hidden="true"></div>
+
+        <div class="dossier-body">
+          <div id="encyclopedia-list-countries" class="encyclopedia-index-list" aria-label="國家檔案索引"></div>
+          <div id="encyclopedia-detail-countries" class="encyclopedia-detail-container" aria-live="polite"></div>
+        </div>
+
+        <footer class="dossier-footer">
+          <a class="dossier-nav-link" href="#events" data-route="events">← 上一卷：歷史事件</a>
+          <a class="dossier-nav-link" href="#people" data-route="people">下一卷：人物檔案 →</a>
+        </footer>
+      </article>
+    </section>
+
+    <!-- 內頁框架 E：人物檔案 -->
+    <section id="view-people" class="page-view" data-view="people" hidden aria-labelledby="people-title">
+      <article class="dossier-sheet">
+        <span class="corner-ornament corner-tl" aria-hidden="true"></span>
+        <span class="corner-ornament corner-tr" aria-hidden="true"></span>
+        <span class="corner-ornament corner-bl" aria-hidden="true"></span>
+        <span class="corner-ornament corner-br" aria-hidden="true"></span>
+
+        <div class="dossier-header">
+          <div class="dossier-meta">
+            <span class="folio-code">FOLIO V · BIOGRAPHY RECORDS</span>
+            <h1 id="people-title" class="dossier-title">人物檔案</h1>
+            <p class="dossier-subtitle">Historical Figures</p>
+          </div>
+        </div>
+
+        <div class="dossier-rule" aria-hidden="true"></div>
+
+        <div class="dossier-body">
+          <div id="encyclopedia-list-people" class="encyclopedia-index-list" aria-label="人物檔案索引"></div>
+          <div id="encyclopedia-detail-people" class="encyclopedia-detail-container" aria-live="polite"></div>
+        </div>
+
+        <footer class="dossier-footer">
+          <a class="dossier-nav-link" href="#countries" data-route="countries">← 上一卷：國家檔案</a>
+          <a class="dossier-nav-link" href="#home" data-route="home">返回首頁 →</a>
+        </footer>
+      </article>
+    </section>
+  </main>
+
+  <!-- 共用頁尾 -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>World Odyssey</strong>
+        <span>第二次世界大戰：世界秩序的崩解與重塑（1931–1949）</span>
+      </div>
+      <div class="footer-meta">
+        <span>復古檔案風格互動式歷史學習網站 · 第二階段：首頁與共用導覽</span>
+      </div>
+    </div>
+  </footer>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
